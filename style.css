@@ -199,3 +199,29 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;
 .vbuy a{flex:1;text-align:center;font-size:13px;font-weight:600;color:#111117;background:#fff;border-radius:8px;padding:9px 4px;min-height:36px;text-decoration:none}
 .vbuy a:hover{background:#DDE4FF}
 .vtile figcaption{display:flex;flex-direction:column;align-items:flex-start}.vtile .vbuy{align-self:stretch;margin-top:auto;padding-top:10px}.vtile{display:flex;flex-direction:column}.vtile figcaption{flex:1}
+@media (max-width:700px){
+ .top-in{flex-wrap:nowrap;justify-content:space-between;padding-top:6px;padding-bottom:6px;gap:8px}
+ .brand span{display:none}
+ .top nav{flex-wrap:nowrap;overflow-x:auto;-webkit-overflow-scrolling:touch;scrollbar-width:none;gap:0}
+ .top nav::-webkit-scrollbar{display:none}
+ .top nav a{padding:10px 8px;font-size:14px;white-space:nowrap}
+ .langs{margin-left:4px;position:static}
+ .langs ul{right:8px;top:56px}
+ .hero-logo{display:none}
+ .hero{padding-top:36px;padding-bottom:40px}
+ .head{flex-direction:column;align-items:flex-start;margin-bottom:20px}
+ .block{padding-top:40px}
+ .vbanner{height:150px;object-fit:cover;object-position:center 35%;margin-top:26px}
+ .vbig{padding:8px 18px 8px 14px}.vbig-n{font-size:34px}.vbig-l{font-size:12px}
+ .vtile figcaption{padding:8px 10px 10px;font-size:13px}
+ .vbuy a{font-size:12px;padding:8px 2px}
+ .shotrow img{width:200px;height:auto}
+ .prices{gap:12px}
+}
+@media (max-width:700px){
+ .langs summary{font-size:0;padding:6px 8px;min-width:40px}
+ .langs summary .flag{margin-right:0}
+ .top nav a{padding:10px 7px;font-size:13.5px}
+ .hero,.hero-in{min-height:0}
+ .hero-in{padding-bottom:0}
+}
