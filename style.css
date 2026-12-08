@@ -225,3 +225,22 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;
  .hero,.hero-in{min-height:0}
  .hero-in{padding-bottom:0}
 }
+
+/* Temi per pagina app: colori presi dalle icone */
+.t-cifra{--dk:#0B3B22;--ac:#16893F;--acd:#0F6E32;--tn:#EAF6EE;--ln:#BFE3CB}
+.t-emia{--dk:#4E1A12;--ac:#C2412A;--acd:#9E3220;--tn:#FBEEEA;--ln:#F1C9BF}
+.t-batonkey{--dk:#151515;--ac:#B8730A;--acd:#8F5A08;--tn:#FFF4E0;--ln:#F2D9A6}
+.t-turbofuel{--dk:#35110A;--ac:#C93F15;--acd:#A1310F;--tn:#FDEEE7;--ln:#F5C7B3}
+.t-benarri{--dk:#0B4552;--ac:#00849B;--acd:#006A7C;--tn:#FFF6E6;--ln:#BFE4EA}
+[class^=t-] .top,[class^=t-] .foot{background:var(--dk)}
+[class^=t-] .pagehead{background:var(--tn);border-bottom-color:var(--ln)}
+[class^=t-] .btn{background:var(--ac)}[class^=t-] .btn:hover{background:var(--acd)}
+[class^=t-] .btn.dark{background:var(--dk)}
+[class^=t-] .pricebox.main{border-color:var(--ac);box-shadow:0 0 0 1px var(--ac)}
+[class^=t-] .app-main section.hl,[class^=t-] .note,[class^=t-] .answer{background:var(--tn)}
+[class^=t-] .answer{border-left-color:var(--ac)}
+[class^=t-] .qa summary::after,[class^=t-] .faq summary::after{border-color:var(--ac)}
+[class^=t-] .app-main a,[class^=t-] .facts a,[class^=t-] .crumb a{color:var(--acd)}
+[class^=t-] .app-main h2{color:var(--dk)}
+[class^=t-] .shotrow img{border-color:var(--ln);background:var(--tn)}
+[class^=t-] .facts{border-color:var(--ln)}
