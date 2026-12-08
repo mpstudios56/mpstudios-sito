@@ -244,3 +244,11 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;
 [class^=t-] .app-main h2{color:var(--dk)}
 [class^=t-] .shotrow img{border-color:var(--ln);background:var(--tn)}
 [class^=t-] .facts{border-color:var(--ln)}
+/* Cifra: giallo dell'icona di Cifra+ */
+.t-cifra{--gl:#F2B705;--gld:#D99E00;--gtn:#FFF7DA;--gln:#F2D77A}
+.t-cifra .pricebox.main{border-color:var(--gl);box-shadow:0 0 0 1px var(--gl);background:linear-gradient(180deg,#FFFDF3,#fff)}
+.t-cifra .pricebox.main .btn{background:var(--gl);color:#1F1700}.t-cifra .pricebox.main .btn:hover{background:var(--gld);color:#1F1700}
+.t-cifra .app-main section.hl{background:var(--gtn);border:1px solid var(--gln)}
+.t-cifra .app-main section.hl h2{color:#5C4300}
+.t-cifra .pagehead{background:linear-gradient(135deg,var(--tn) 0%,var(--tn) 62%,var(--gtn) 100%)}
+.t-cifra .top{box-shadow:inset 0 -3px 0 var(--gl)}
