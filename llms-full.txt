@@ -318,6 +318,55 @@ Per far arrivare in automatico a un'altra persona il contenuto di una notifica A
 - Calendario settimanale, statistiche degli invii, blocco con PIN o impronta.
 - Nessun account e nessun server dello sviluppatore.
 
+## Come portare i movimenti da un'altra app di spese senza perdere lo storico
+URL: https://mpstudios.eu/guide/importare-movimenti-altra-app/
+
+Per cambiare app di spese senza ricominciare da zero si esportano i movimenti dalla vecchia app in CSV o QIF, si importano nella nuova e si controllano saldi e categorie. Con Cifra l'operazione richiede pochi minuti per ogni conto.
+
+### 1. Esportare dalla vecchia app
+- Cerca nelle impostazioni la voce Esporta, Backup o Dati: quasi tutte le app di finanza personale offrono almeno il CSV.
+- Esporta un conto alla volta, se l'app lo permette: è più semplice controllare i saldi dopo.
+- Salva il file sul telefono o su Google Drive.
+
+### 2. CSV o QIF
+- Il QIF conserva conto, data, importo, beneficiario e categoria in un formato standard: se c'è, è la scelta più comoda.
+- Il CSV è una tabella: va bene quando le colonne hanno nomi chiari (data, importo, descrizione).
+- Controlla il separatore dei decimali: 12,50 e 12.50 sono letti in modo diverso.
+
+### 3. Import in Cifra
+- Öffnen Sie in Cifra die Importfunktion und wählen Sie die Datei.
+- Cifra erkennt die Spalten, auch mit Namen in anderen Sprachen, und zeigt, wie es sie zugeordnet hat: Datum, Betrag, Konto, Kategorie, Empfänger. Sie korrigieren sie bei Bedarf.
+- Bevor etwas geschrieben wird, erstellt Cifra selbst eine Sicherung; am Ende zeigt es eine Zusammenfassung des Imports.
+
+### 4. Controllare il risultato
+- Confronta il saldo di ogni conto con quello della vecchia app alla stessa data.
+- Cerca i doppioni nei giorni a cavallo tra un'esportazione e l'altra.
+- Fai subito un backup completo, così il punto di partenza resta salvato.
+
+## Richiami dei vaccini dei figli: come non dimenticare le date
+URL: https://mpstudios.eu/guide/promemoria-vaccini-figli/
+
+Per non dimenticare i richiami dei vaccini dei figli conviene segnare ogni data nel calendario del telefono con un avviso qualche settimana prima, partendo dal calendario ufficiale e dalle date indicate dalla ASL o dal pediatra.
+
+### Da dove partire
+- Il calendario vaccinale nazionale è pubblicato dal Ministero della Salute: https://www.salute.gov.it/portale/vaccinazioni/
+- Le date precise per tuo figlio le comunica la ASL o il pediatra: sono quelle da segnare.
+- Alcune regioni hanno calendari propri, con differenze rispetto a quello nazionale.
+
+### Segnare le date
+- Inserisci ogni appuntamento nel calendario del telefono appena lo ricevi.
+- Metti un avviso qualche settimana prima e uno il giorno prima.
+- Con più figli, usa un colore o un nome diverso per ciascuno.
+
+### Tenere i documenti
+- Fotografa o scarica il certificato vaccinale dopo ogni seduta.
+- Tieni tutto in un posto solo, diviso per persona: serve per la scuola, i viaggi e le visite.
+
+### Come lo fa EMIA
+- Una pagina per ogni persona della famiglia, con vaccini e documenti allegati.
+- Ogni data inserita va nell'agenda di EMIA e nel calendario del telefono, con promemoria.
+- EMIA è un'agenda e non sostituisce le indicazioni del pediatra o della ASL.
+
 ## Domande frequenti
 - **Chi c'è dietro MPStudios?** Marcello Pandolfo, consulente IT e telecomunicazioni. Progetta, sviluppa e pubblica le app da solo, con il marchio MPStudios.
 - **Le app chiedono di creare un account?** No. Si installano da Google Play e si usano subito, senza registrazione.
@@ -646,6 +695,55 @@ To send the content of an Android notification to another person automatically, 
 - Email and SMS automatically, even with the screen off; WhatsApp and Telegram too.
 - Weekly schedule, forwarding statistics, PIN or fingerprint lock.
 - No account and no developer servers.
+
+## How to move your transactions from another expense app without losing your history
+URL: https://mpstudios.eu/en/guides/import-transactions-other-app/
+
+To switch expense app without starting from scratch, export your transactions from the old app as CSV or QIF, import them into the new one and check balances and categories. With Cifra it takes a few minutes per account.
+
+### 1. Export from the old app
+- Look in the settings for Export, Backup or Data: almost every personal finance app offers at least CSV.
+- Export one account at a time if the app allows it: checking balances afterwards is easier.
+- Save the file on the phone or on Google Drive.
+
+### 2. CSV or QIF
+- QIF keeps account, date, amount, payee and category in a standard format: if available, it is the easiest choice.
+- CSV is a table: it works when the columns have clear names (date, amount, description).
+- Check the decimal separator: 12,50 and 12.50 are read differently.
+
+### 3. Import into Cifra
+- In Cifra open the import function and pick the file.
+- Choose the target account and match the CSV columns to Cifra's fields.
+- Missing categories are created, or you match them to the ones you already have.
+
+### 4. Check the result
+- Compare each account's balance with the old app's balance on the same date.
+- Look for duplicates around the days between two exports.
+- Make a full backup straight away, so your starting point is saved.
+
+## Your children's vaccine boosters: how not to forget the dates
+URL: https://mpstudios.eu/en/guides/children-vaccine-reminders/
+
+To keep track of your children's vaccine boosters, put every date in your phone calendar with a reminder a few weeks ahead, starting from the official schedule and the dates given by your health service or paediatrician.
+
+### Where to start
+- Every country publishes an official immunisation schedule; in Italy it is on the Ministry of Health website: https://www.salute.gov.it/portale/vaccinazioni/
+- The exact dates for your child come from your health service or paediatrician: those are the ones to note.
+- Some regions have their own schedules, which differ from the national one.
+
+### Noting the dates
+- Add each appointment to your phone calendar as soon as you get it.
+- Set one reminder a few weeks ahead and one the day before.
+- With several children, use a different colour or name for each.
+
+### Keeping the documents
+- Photograph or download the vaccination certificate after each visit.
+- Keep everything in one place, split by person: you need it for school, travel and check-ups.
+
+### How EMIA does it
+- One page for each family member, with vaccines and attached documents.
+- Every date you enter goes into EMIA's agenda and the phone calendar, with reminders.
+- EMIA is an agenda and does not replace the advice of your paediatrician or health service.
 
 ## Frequently asked questions
 - **Who is behind MPStudios?** Marcello Pandolfo, an IT and telecom consultant. He designs, builds and publishes the apps on his own, under the MPStudios brand.
@@ -976,6 +1074,55 @@ Para que el contenido de una notificación Android llegue automáticamente a otr
 - Calendario semanal, estadísticas de envíos, bloqueo con PIN o huella.
 - Sin cuenta y sin servidores del desarrollador.
 
+## Cómo pasar tus movimientos desde otra app de gastos sin perder el historial
+URL: https://mpstudios.eu/es/guias/importar-movimientos-otra-app/
+
+Para cambiar de app de gastos sin empezar de cero, se exportan los movimientos de la app antigua en CSV o QIF, se importan en la nueva y se revisan saldos y categorías. Con Cifra lleva pocos minutos por cuenta.
+
+### 1. Exportar desde la app antigua
+- Busca en los ajustes Exportar, Copia de seguridad o Datos: casi todas las apps de finanzas personales ofrecen al menos CSV.
+- Exporta una cuenta cada vez si la app lo permite: luego es más fácil revisar los saldos.
+- Guarda el archivo en el teléfono o en Google Drive.
+
+### 2. CSV o QIF
+- El QIF conserva cuenta, fecha, importe, beneficiario y categoría en un formato estándar: si está disponible, es lo más cómodo.
+- El CSV es una tabla: funciona cuando las columnas tienen nombres claros (fecha, importe, descripción).
+- Revisa el separador decimal: 12,50 y 12.50 se leen de forma distinta.
+
+### 3. Importar en Cifra
+- En Cifra abre la función de importación y elige el archivo.
+- Indica la cuenta de destino y empareja las columnas del CSV con los campos de Cifra.
+- Las categorías que no existen se crean, o las emparejas con las que ya tienes.
+
+### 4. Revisar el resultado
+- Compara el saldo de cada cuenta con el de la app antigua en la misma fecha.
+- Busca duplicados en los días entre una exportación y otra.
+- Haz enseguida una copia completa para guardar el punto de partida.
+
+## Dosis de refuerzo de las vacunas de tus hijos: cómo no olvidar las fechas
+URL: https://mpstudios.eu/es/guias/recordatorios-vacunas-hijos/
+
+Para no olvidar las dosis de refuerzo de las vacunas de tus hijos, anota cada fecha en el calendario del teléfono con un aviso unas semanas antes, partiendo del calendario oficial y de las fechas que indique tu servicio de salud o el pediatra.
+
+### Por dónde empezar
+- Cada país publica un calendario de vacunación oficial; en Italia está en la web del Ministerio de Sanidad: https://www.salute.gov.it/portale/vaccinazioni/
+- Las fechas exactas para tu hijo las da tu servicio de salud o el pediatra: son las que hay que anotar.
+- Algunas regiones tienen calendarios propios, distintos del nacional.
+
+### Anotar las fechas
+- Añade cada cita al calendario del teléfono en cuanto la recibas.
+- Pon un aviso unas semanas antes y otro el día anterior.
+- Con varios hijos, usa un color o un nombre distinto para cada uno.
+
+### Guardar los documentos
+- Fotografía o descarga el certificado de vacunación después de cada cita.
+- Guárdalo todo en un solo sitio, por persona: lo necesitarás para el colegio, los viajes y las revisiones.
+
+### Cómo lo hace EMIA
+- Una página para cada miembro de la familia, con vacunas y documentos adjuntos.
+- Cada fecha que introduces va a la agenda de EMIA y al calendario del teléfono, con recordatorios.
+- EMIA es una agenda y no sustituye las indicaciones del pediatra o del servicio de salud.
+
 ## Preguntas frecuentes
 - **¿Quién está detrás de MPStudios?** Marcello Pandolfo, consultor de TI y telecomunicaciones. Diseña, desarrolla y publica las apps él solo, con la marca MPStudios.
 - **¿Las apps piden crear una cuenta?** No. Se instalan desde Google Play y se usan enseguida, sin registro.
@@ -1305,6 +1452,55 @@ Pour envoyer automatiquement à une autre personne le contenu d'une notification
 - Calendrier hebdomadaire, statistiques d'envoi, verrouillage par code PIN ou empreinte.
 - Aucun compte et aucun serveur du développeur.
 
+## Comment transférer vos opérations depuis une autre application de dépenses sans perdre l'historique
+URL: https://mpstudios.eu/fr/guides/importer-operations-autre-application/
+
+Pour changer d'application de dépenses sans repartir de zéro, on exporte les opérations de l'ancienne application en CSV ou QIF, on les importe dans la nouvelle et on vérifie soldes et catégories. Avec Cifra, cela prend quelques minutes par compte.
+
+### 1. Exporter depuis l'ancienne application
+- Cherchez dans les réglages Exporter, Sauvegarde ou Données : presque toutes les applications de finances personnelles proposent au moins le CSV.
+- Exportez un compte à la fois si l'application le permet : vérifier les soldes est ensuite plus simple.
+- Enregistrez le fichier sur le téléphone ou sur Google Drive.
+
+### 2. CSV ou QIF
+- Le QIF conserve compte, date, montant, bénéficiaire et catégorie dans un format standard : s'il est disponible, c'est le plus pratique.
+- Le CSV est un tableau : il convient quand les colonnes ont des noms clairs (date, montant, description).
+- Vérifiez le séparateur décimal : 12,50 et 12.50 ne sont pas lus de la même façon.
+
+### 3. Importer dans Cifra
+- Dans Cifra, ouvrez la fonction d'import et choisissez le fichier.
+- Indiquez le compte de destination et associez les colonnes du CSV aux champs de Cifra.
+- Les catégories manquantes sont créées, ou vous les associez à celles que vous avez déjà.
+
+### 4. Vérifier le résultat
+- Comparez le solde de chaque compte avec celui de l'ancienne application à la même date.
+- Cherchez les doublons autour des jours entre deux exports.
+- Faites tout de suite une sauvegarde complète pour garder le point de départ.
+
+## Rappels des vaccins de vos enfants : comment ne pas oublier les dates
+URL: https://mpstudios.eu/fr/guides/rappels-vaccins-enfants/
+
+Pour ne pas oublier les rappels des vaccins de vos enfants, notez chaque date dans le calendrier du téléphone avec un rappel quelques semaines avant, à partir du calendrier officiel et des dates données par votre service de santé ou le pédiatre.
+
+### Par où commencer
+- Chaque pays publie un calendrier vaccinal officiel ; en Italie, il est sur le site du ministère de la Santé : https://www.salute.gov.it/portale/vaccinazioni/
+- Les dates précises pour votre enfant viennent de votre service de santé ou du pédiatre : ce sont celles à noter.
+- Certaines régions ont leur propre calendrier, différent du calendrier national.
+
+### Noter les dates
+- Ajoutez chaque rendez-vous au calendrier du téléphone dès que vous le recevez.
+- Mettez un rappel quelques semaines avant et un autre la veille.
+- Avec plusieurs enfants, utilisez une couleur ou un nom différent pour chacun.
+
+### Garder les documents
+- Photographiez ou téléchargez le certificat de vaccination après chaque rendez-vous.
+- Gardez tout au même endroit, par personne : vous en aurez besoin pour l'école, les voyages et les visites.
+
+### Comment fait EMIA
+- Une page pour chaque membre de la famille, avec vaccins et documents joints.
+- Chaque date saisie va dans l'agenda d'EMIA et dans le calendrier du téléphone, avec rappels.
+- EMIA est un agenda et ne remplace pas les indications du pédiatre ou du service de santé.
+
 ## Questions fréquentes
 - **Qui est derrière MPStudios ?** Marcello Pandolfo, consultant en informatique et télécommunications. Il conçoit, développe et publie les applications seul, sous la marque MPStudios.
 - **Les applications demandent-elles de créer un compte ?** Non. Elles s'installent depuis Google Play et s'utilisent tout de suite, sans inscription.
@@ -1633,6 +1829,55 @@ Damit der Inhalt einer Android-Benachrichtigung automatisch bei einer anderen Pe
 - E-Mail automatisch, auch bei ausgeschaltetem Bildschirm; SMS, WhatsApp und Telegram mit einem Tippen.
 - Wochenplan, Statistiken der Weiterleitungen, Sperre per PIN oder Fingerabdruck.
 - Kein Konto und keine Server des Entwicklers.
+
+## So übernehmen Sie Ihre Buchungen aus einer anderen Ausgaben-App, ohne den Verlauf zu verlieren
+URL: https://mpstudios.eu/de/ratgeber/buchungen-aus-anderer-app-importieren/
+
+Um die Ausgaben-App zu wechseln, ohne bei null anzufangen, exportieren Sie die Buchungen aus der alten App als CSV oder QIF, importieren sie in die neue und prüfen Salden und Kategorien. Mit Cifra dauert das wenige Minuten pro Konto.
+
+### 1. Export aus der alten App
+- Suchen Sie in den Einstellungen nach Export, Sicherung oder Daten: Fast jede Finanz-App bietet mindestens CSV.
+- Exportieren Sie, wenn möglich, ein Konto nach dem anderen: Die Salden lassen sich danach leichter prüfen.
+- Speichern Sie die Datei auf dem Telefon oder in Google Drive.
+
+### 2. CSV oder QIF
+- QIF speichert Konto, Datum, Betrag, Empfänger und Kategorie in einem Standardformat: Wenn verfügbar, ist es am bequemsten.
+- CSV ist eine Tabelle: Sie funktioniert, wenn die Spalten klare Namen haben (Datum, Betrag, Beschreibung).
+- Achten Sie auf das Dezimaltrennzeichen: 12,50 und 12.50 werden unterschiedlich gelesen.
+
+### 3. Import in Cifra
+- Öffnen Sie in Cifra die Importfunktion und wählen Sie die Datei.
+- Wählen Sie das Zielkonto und ordnen Sie die CSV-Spalten den Feldern von Cifra zu.
+- Fehlende Kategorien werden angelegt, oder Sie ordnen sie vorhandenen zu.
+
+### 4. Ergebnis prüfen
+- Vergleichen Sie den Saldo jedes Kontos mit dem der alten App zum selben Datum.
+- Suchen Sie nach Doppelungen an den Tagen zwischen zwei Exporten.
+- Erstellen Sie sofort eine vollständige Sicherung, damit der Ausgangspunkt gespeichert ist.
+
+## Auffrischimpfungen der Kinder: So vergessen Sie keinen Termin
+URL: https://mpstudios.eu/de/ratgeber/impftermine-kinder-erinnerungen/
+
+Damit Sie keine Auffrischimpfung Ihrer Kinder vergessen, tragen Sie jeden Termin mit einer Erinnerung einige Wochen vorher in den Kalender des Telefons ein, ausgehend vom offiziellen Impfkalender und den Terminen von Gesundheitsamt oder Kinderarzt.
+
+### Wo Sie anfangen
+- Jedes Land veröffentlicht einen offiziellen Impfkalender; in Italien steht er auf der Website des Gesundheitsministeriums: https://www.salute.gov.it/portale/vaccinazioni/
+- Die genauen Termine für Ihr Kind nennt Ihnen der Gesundheitsdienst oder der Kinderarzt: Diese sollten Sie eintragen.
+- Manche Regionen haben eigene Kalender, die vom nationalen abweichen.
+
+### Termine eintragen
+- Tragen Sie jeden Termin in den Kalender des Telefons ein, sobald Sie ihn erhalten.
+- Stellen Sie eine Erinnerung einige Wochen vorher und eine am Vortag.
+- Bei mehreren Kindern hilft eine eigene Farbe oder ein eigener Name für jedes Kind.
+
+### Nachweise aufbewahren
+- Fotografieren oder laden Sie den Impfnachweis nach jedem Termin herunter.
+- Bewahren Sie alles an einem Ort auf, nach Person getrennt: Sie brauchen es für Schule, Reisen und Untersuchungen.
+
+### So macht es EMIA
+- Eine Seite für jedes Familienmitglied, mit Impfungen und angehängten Dokumenten.
+- Jeder eingetragene Termin landet in der Agenda von EMIA und im Kalender des Telefons, mit Erinnerungen.
+- EMIA ist eine Agenda und ersetzt nicht die Hinweise des Kinderarztes oder des Gesundheitsdienstes.
 
 ## Häufige Fragen
 - **Wer steht hinter MPStudios?** Marcello Pandolfo, IT- und Telekommunikationsberater. Er entwirft, entwickelt und veröffentlicht die Apps allein, unter der Marke MPStudios.

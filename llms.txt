@@ -15,6 +15,8 @@
 - [Bollo, assicurazione, revisione e tagliando: come non dimenticare più una scadenza dell'auto o della moto](https://mpstudios.eu/guide/scadenze-bollo-assicurazione-revisione/): Le quattro scadenze di ogni veicolo, ogni quanto tornano e un modo semplice per farle arrivare come promemoria sul telefono.
 - [Guida per gli ospiti di una casa vacanza: cosa scrivere e come consegnarla](https://mpstudios.eu/guide/guida-ospiti-casa-vacanza/): Le informazioni che ogni ospite chiede, in che ordine metterle e perché una guida digitale riduce i messaggi durante il soggiorno.
 - [Come inoltrare in automatico le notifiche di un telefono Android a un'altra persona](https://mpstudios.eu/guide/inoltrare-notifiche-android/): Quando una notifica arriva su un telefono condiviso ma serve a qualcun altro: le soluzioni manuali, i loro limiti e come impostare un inoltro automatico.
+- [Come portare i movimenti da un'altra app di spese senza perdere lo storico](https://mpstudios.eu/guide/importare-movimenti-altra-app/): Esportare i dati dalla vecchia app, scegliere il formato giusto tra CSV e QIF e controllare conti e categorie dopo l'importazione.
+- [Richiami dei vaccini dei figli: come non dimenticare le date](https://mpstudios.eu/guide/promemoria-vaccini-figli/): Dove trovare il calendario ufficiale, come segnare le date nel calendario del telefono e come tenere insieme i certificati di tutta la famiglia.
 
 ## Altre lingue
 - English: https://mpstudios.eu/en/ | FAQ https://mpstudios.eu/en/faq/
