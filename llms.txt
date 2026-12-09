@@ -5,7 +5,7 @@
 ## App
 - [Cifra e Cifra+](https://mpstudios.eu/cifra/): Cifra è un'app Android per le finanze personali: conti, movimenti, budget e report restano sul telefono. Non chiede account, non mostra pubblicità e non usa server dello sviluppatore. Prezzo: Cifra gratuita; Cifra+ 5,99 €, pagamento unico. Stato: Su Google Play. Ultima versione: 2.5.0 (19/11/2026).
 - [EMIA](https://mpstudios.eu/emia/): EMIA è un'app Android che tiene in ordine referti, analisi, terapie, vaccini, gravidanza, scadenze e appuntamenti di tutta la famiglia, amici a 4 zampe compresi. I dati restano sul telefono. Prezzo: Prova gratuita di 60 giorni; da 14,99 € l'anno o 29,99 € una tantum. Stato: Su Google Play. Ultima versione: 1.4.0 (20/11/2026).
-- [Batonkey](https://mpstudios.eu/batonkey/): Batonkey è un'app Android che legge le notifiche del telefono e ne inoltra il contenuto alle persone che scegli tu, secondo regole decise da te: via email in automatico, anche a schermo spento, oppure via SMS, WhatsApp o Telegram con un tocco. Prezzo: Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti. Stato: In arrivo su Google Play.
+- [Batonkey](https://mpstudios.eu/batonkey/): Batonkey è un'app Android che legge le notifiche del telefono e ne inoltra il contenuto alle persone che scegli tu, secondo regole decise da te: via email e SMS in automatico, anche a schermo spento, oppure via WhatsApp o Telegram. Prezzo: Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti. Stato: Su Google Play. Ultima versione: 1.2.2 (03/12/2026).
 - [Turbofuel](https://mpstudios.eu/turbofuel/): Turbofuel è un'app Android per la manutenzione di moto, scooter, auto e furgoni: mostra cosa è a posto, cosa è vicino e cosa è scaduto, con storico degli interventi, scadenze e documenti del mezzo. Prezzo: Moto e scooter gratuiti; auto e furgoni nella versione PRO. Stato: In sviluppo.
 - [Benarri](https://mpstudios.eu/benarri/): Benarri è una guida digitale per gli ospiti di una casa vacanza: Wi-Fi, chiavi, regole, parcheggio, contatti, bus ed emergenze in cinque lingue. Sostituisce il raccoglitore cartaceo e i lunghi messaggi su WhatsApp. Prezzo: Benarri per gli ospiti: gratuita; Benarri Host: a pagamento. Stato: In sviluppo.
 
@@ -41,7 +41,7 @@
 - **Cosa succede se cambio telefono?** Fai un backup dal vecchio telefono e lo ripristini sul nuovo. Gli acquisti fatti su Google Play restano legati al tuo account Google: reinstallando l'app con lo stesso account li ritrovi.
 - **Come segnalo un problema o chiedo una funzione?** Scrivimi all'indirizzo email indicato nella pagina Chi sono. Rispondo io, e le segnalazioni finiscono negli aggiornamenti.
 - **Perché alcune app sono a pagamento?** Non vendo dati e non uso server: il prezzo paga lo sviluppo e gli aggiornamenti. Cifra ha una versione gratuita; EMIA e Batonkey hanno una prova gratuita.
-- **Quando escono Batonkey, Turbofuel e Benarri?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
+- **Quando escono Turbofuel e Benarri?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
 
 ## Domande frequenti: Cifra e Cifra+
 - **Cifra è gratuita?** Sì. Cifra è gratuita e senza pubblicità. Cifra+ costa 5,99 € con un pagamento unico su Google Play, senza abbonamento.
@@ -60,7 +60,7 @@
 ## Domande frequenti: Batonkey
 - **A cosa serve Batonkey?** A girare in automatico il contenuto di una notifica alla persona che ne ha bisogno, quando la notifica arriva su un telefono usato da più persone: un ufficio, un negozio, una famiglia.
 - **Quanto costa?** Il telefono Host ha una prova gratuita, poi costa 59,99 € l'anno. I telefoni Guest dei colleghi sono sempre gratuiti.
-- **Su quali canali inoltra?** Email in automatico, anche a schermo spento; SMS, WhatsApp e Telegram con un tocco.
+- **Su quali canali inoltra?** Email e SMS in automatico, anche a schermo spento; inoltre WhatsApp e Telegram.
 - **Posso limitare l'inoltro agli orari di lavoro?** Sì, con il calendario settimanale delle regole.
 - **Le notifiche passano da un server?** No. Batonkey legge le notifiche solo sul telefono e non ha account né server dello sviluppatore.
 

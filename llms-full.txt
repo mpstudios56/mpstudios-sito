@@ -89,7 +89,7 @@ Prova gratuita di 60 giorni; da 14,99 € l'anno o 29,99 € una tantum
 ## Batonkey | Inoltro automatico delle notifiche
 URL: https://mpstudios.eu/batonkey/
 
-Batonkey è un'app Android che legge le notifiche del telefono e ne inoltra il contenuto alle persone che scegli tu, secondo regole decise da te: via email in automatico, anche a schermo spento, oppure via SMS, WhatsApp o Telegram con un tocco.
+Batonkey è un'app Android che legge le notifiche del telefono e ne inoltra il contenuto alle persone che scegli tu, secondo regole decise da te: via email e SMS in automatico, anche a schermo spento, oppure via WhatsApp o Telegram.
 
 Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti
 
@@ -113,9 +113,12 @@ Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti
 ### Domande frequenti
 - **A cosa serve Batonkey?** A girare in automatico il contenuto di una notifica alla persona che ne ha bisogno, quando la notifica arriva su un telefono usato da più persone: un ufficio, un negozio, una famiglia.
 - **Quanto costa?** Il telefono Host ha una prova gratuita, poi costa 59,99 € l'anno. I telefoni Guest dei colleghi sono sempre gratuiti.
-- **Su quali canali inoltra?** Email in automatico, anche a schermo spento; SMS, WhatsApp e Telegram con un tocco.
+- **Su quali canali inoltra?** Email e SMS in automatico, anche a schermo spento; inoltre WhatsApp e Telegram.
 - **Posso limitare l'inoltro agli orari di lavoro?** Sì, con il calendario settimanale delle regole.
 - **Le notifiche passano da un server?** No. Batonkey legge le notifiche solo sul telefono e non ha account né server dello sviluppatore.
+
+### Storico delle versioni
+- 1.2.2 (03/12/2026): Prima versione pubblica su Google Play. Prima di chiedere il permesso di inviare SMS, l'app spiega come lo usa: inoltro automatico ai numeri delle regole e richieste di prenotazione al telefono Host, con i possibili costi. Testo dei messaggi di prenotazione più chiaro.
 
 ## Turbofuel | Manutenzione di moto e auto
 URL: https://mpstudios.eu/turbofuel/
@@ -324,7 +327,7 @@ Per far arrivare in automatico a un'altra persona il contenuto di una notifica A
 - **Cosa succede se cambio telefono?** Fai un backup dal vecchio telefono e lo ripristini sul nuovo. Gli acquisti fatti su Google Play restano legati al tuo account Google: reinstallando l'app con lo stesso account li ritrovi.
 - **Come segnalo un problema o chiedo una funzione?** Scrivimi all'indirizzo email indicato nella pagina Chi sono. Rispondo io, e le segnalazioni finiscono negli aggiornamenti.
 - **Perché alcune app sono a pagamento?** Non vendo dati e non uso server: il prezzo paga lo sviluppo e gli aggiornamenti. Cifra ha una versione gratuita; EMIA e Batonkey hanno una prova gratuita.
-- **Quando escono Batonkey, Turbofuel e Benarri?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
+- **Quando escono Turbofuel e Benarri?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
 
 # English
 
@@ -415,7 +418,7 @@ EMIA is an Android app that keeps your whole family's lab reports, tests, treatm
 ## Batonkey | Automatic notification forwarding
 URL: https://mpstudios.eu/en/batonkey/
 
-Batonkey is an Android app that reads the phone's notifications and forwards their content to the people you choose, following rules you set: by email automatically, even with the screen off, or by SMS, WhatsApp or Telegram with one tap.
+Batonkey is an Android app that reads the phone's notifications and forwards their content to the people you choose, following rules you set: by email and SMS automatically, even with the screen off, or by WhatsApp or Telegram.
 
 Host phone: free trial, then €59.99 a year; Guest phones: free
 
@@ -439,9 +442,12 @@ Host phone: free trial, then €59.99 a year; Guest phones: free
 ### Frequently asked questions
 - **What is Batonkey for?** It forwards the content of a notification to the person who needs it, automatically, when the notification lands on a phone used by several people: an office, a shop, a family.
 - **How much does it cost?** The Host phone has a free trial, then costs €59.99 a year. Colleagues' Guest phones are always free.
-- **Which channels does it use?** Email automatically, even with the screen off; SMS, WhatsApp and Telegram with one tap.
+- **Which channels does it use?** Email and SMS automatically, even with the screen off; WhatsApp and Telegram too.
 - **Can I limit forwarding to working hours?** Yes, with the rules' weekly schedule.
 - **Do notifications go through a server?** No. Batonkey reads notifications only on the phone and has no accounts or developer servers.
+
+### Version history
+- 1.2.2 (3 December 2026): First public release on Google Play. Before asking for permission to send SMS, the app explains how it uses it: automatic forwarding to the numbers in your rules and booking requests to the Host phone, with possible costs. Clearer booking message text.
 
 ## Turbofuel | Motorbike and car maintenance
 URL: https://mpstudios.eu/en/turbofuel/
@@ -637,7 +643,7 @@ To send the content of an Android notification to another person automatically, 
 
 ### How Batonkey does it
 - Rules are created from a notification you already received.
-- Email automatically, even with the screen off; SMS, WhatsApp and Telegram with one tap.
+- Email and SMS automatically, even with the screen off; WhatsApp and Telegram too.
 - Weekly schedule, forwarding statistics, PIN or fingerprint lock.
 - No account and no developer servers.
 
@@ -650,7 +656,7 @@ To send the content of an Android notification to another person automatically, 
 - **What happens if I change phone?** Make a backup on the old phone and restore it on the new one. Purchases made on Google Play stay linked to your Google account: reinstall the app with the same account and they are there.
 - **How do I report a problem or ask for a feature?** Write to the email address on the About page. I answer myself, and reports end up in the updates.
 - **Why are some apps paid?** I don't sell data and don't use servers: the price pays for development and updates. Cifra has a free version; EMIA and Batonkey have a free trial.
-- **When will Batonkey, Turbofuel and Benarri be out?** They are in development. When they reach Google Play, their pages on this site will carry the link and the version history.
+- **When will Turbofuel and Benarri be out?** They are in development. When they reach Google Play, their pages on this site will carry the link and the version history.
 
 # Español
 
@@ -741,7 +747,7 @@ Prueba gratuita de 60 días; desde 14,99 € al año o 29,99 € de por vida
 ## Batonkey | Reenvío automático de notificaciones
 URL: https://mpstudios.eu/es/batonkey/
 
-Batonkey es una app Android que lee las notificaciones del teléfono y reenvía su contenido a las personas que elijas, según reglas que decides tú: por correo electrónico de forma automática, incluso con la pantalla apagada, o por SMS, WhatsApp o Telegram con un toque.
+Batonkey es una app Android que lee las notificaciones del teléfono y reenvía su contenido a las personas que elijas, según reglas que decides tú: por correo electrónico y SMS de forma automática, incluso con la pantalla apagada, o por WhatsApp o Telegram.
 
 Teléfono Host: prueba gratuita, después 59,99 € al año; Teléfonos Guest: gratuitos
 
@@ -765,9 +771,12 @@ Teléfono Host: prueba gratuita, después 59,99 € al año; Teléfonos Guest: g
 ### Preguntas frecuentes
 - **¿Para qué sirve Batonkey?** Para reenviar automáticamente el contenido de una notificación a la persona que lo necesita, cuando la notificación llega a un teléfono que usan varias personas: una oficina, una tienda, una familia.
 - **¿Cuánto cuesta?** El teléfono Host tiene una prueba gratuita y después cuesta 59,99 € al año. Los teléfonos Guest de los compañeros son siempre gratuitos.
-- **¿Por qué canales reenvía?** Correo electrónico de forma automática, incluso con la pantalla apagada; SMS, WhatsApp y Telegram con un toque.
+- **¿Por qué canales reenvía?** Correo electrónico y SMS de forma automática, incluso con la pantalla apagada; también WhatsApp y Telegram.
 - **¿Puedo limitar el reenvío al horario laboral?** Sí, con el calendario semanal de las reglas.
 - **¿Las notificaciones pasan por un servidor?** No. Batonkey lee las notificaciones solo en el teléfono y no tiene cuentas ni servidores del desarrollador.
+
+### Historial de versiones
+- 1.2.2 (3 de diciembre de 2026): Primera versión pública en Google Play. Antes de pedir el permiso para enviar SMS, la app explica cómo lo usa: reenvío automático a los números de las reglas y solicitudes de reserva al teléfono Host, con los posibles costes. Texto de los mensajes de reserva más claro.
 
 ## Turbofuel | Mantenimiento de motos y coches
 URL: https://mpstudios.eu/es/turbofuel/
@@ -976,7 +985,7 @@ Para que el contenido de una notificación Android llegue automáticamente a otr
 - **¿Qué pasa si cambio de teléfono?** Haces una copia en el teléfono antiguo y la restauras en el nuevo. Las compras en Google Play quedan vinculadas a tu cuenta de Google: al reinstalar la app con la misma cuenta, las recuperas.
 - **¿Cómo informo de un problema o pido una función?** Escríbeme a la dirección de correo de la página Sobre mí. Respondo yo, y los avisos acaban en las actualizaciones.
 - **¿Por qué algunas apps son de pago?** No vendo datos ni uso servidores: el precio paga el desarrollo y las actualizaciones. Cifra tiene una versión gratuita; EMIA y Batonkey tienen una prueba gratuita.
-- **¿Cuándo salen Batonkey, Turbofuel y Benarri?** Están en desarrollo. Cuando lleguen a Google Play, sus páginas en este sitio mostrarán el enlace y el historial de versiones.
+- **¿Cuándo salen Turbofuel y Benarri?** Están en desarrollo. Cuando lleguen a Google Play, sus páginas en este sitio mostrarán el enlace y el historial de versiones.
 
 # Français
 
@@ -1067,7 +1076,7 @@ Essai gratuit de 60 jours; à partir de 14,99 € par an ou 29,99 € à vie
 ## Batonkey | Transfert automatique des notifications
 URL: https://mpstudios.eu/fr/batonkey/
 
-Batonkey est une application Android qui lit les notifications du téléphone et en transfère le contenu aux personnes que vous choisissez, selon vos règles : par e-mail automatiquement, même écran éteint, ou par SMS, WhatsApp ou Telegram d'un geste.
+Batonkey est une application Android qui lit les notifications du téléphone et en transfère le contenu aux personnes que vous choisissez, selon vos règles : par e-mail et SMS automatiquement, même écran éteint, ou par WhatsApp ou Telegram.
 
 Téléphone Host : essai gratuit, puis 59,99 € par an; Téléphones Guest : gratuits
 
@@ -1091,9 +1100,12 @@ Téléphone Host : essai gratuit, puis 59,99 € par an; Téléphones Guest : gr
 ### Questions fréquentes
 - **À quoi sert Batonkey ?** À transférer automatiquement le contenu d'une notification à la personne qui en a besoin, quand la notification arrive sur un téléphone utilisé par plusieurs personnes : un bureau, un commerce, une famille.
 - **Combien coûte-t-elle ?** Le téléphone Host bénéficie d'un essai gratuit, puis coûte 59,99 € par an. Les téléphones Guest des collègues sont toujours gratuits.
-- **Par quels canaux transfère-t-elle ?** Par e-mail automatiquement, même écran éteint ; par SMS, WhatsApp et Telegram d'un geste.
+- **Par quels canaux transfère-t-elle ?** Par e-mail et SMS automatiquement, même écran éteint ; aussi par WhatsApp et Telegram.
 - **Puis-je limiter le transfert aux heures de travail ?** Oui, avec le calendrier hebdomadaire des règles.
 - **Les notifications passent-elles par un serveur ?** Non. Batonkey lit les notifications uniquement sur le téléphone et n'a ni compte ni serveur du développeur.
+
+### Historique des versions
+- 1.2.2 (3 décembre 2026): Première version publique sur Google Play. Avant de demander l'autorisation d'envoyer des SMS, l'application explique comment elle l'utilise : transfert automatique vers les numéros des règles et demandes de réservation au téléphone Host, avec les coûts possibles. Texte des messages de réservation plus clair.
 
 ## Turbofuel | Entretien des motos et voitures
 URL: https://mpstudios.eu/fr/turbofuel/
@@ -1302,7 +1314,7 @@ Pour envoyer automatiquement à une autre personne le contenu d'une notification
 - **Que se passe-t-il si je change de téléphone ?** Faites une sauvegarde sur l'ancien téléphone et restaurez-la sur le nouveau. Les achats sur Google Play restent liés à votre compte Google : en réinstallant l'application avec le même compte, vous les retrouvez.
 - **Comment signaler un problème ou demander une fonction ?** Écrivez-moi à l'adresse e-mail indiquée sur la page À propos. Je réponds moi-même, et les signalements aboutissent dans les mises à jour.
 - **Pourquoi certaines applications sont-elles payantes ?** Je ne vends pas de données et n'utilise pas de serveurs : le prix paie le développement et les mises à jour. Cifra a une version gratuite ; EMIA et Batonkey ont un essai gratuit.
-- **Quand sortent Batonkey, Turbofuel et Benarri ?** Elles sont en développement. Quand elles arriveront sur Google Play, leurs pages sur ce site indiqueront le lien et l'historique des versions.
+- **Quand sortent Turbofuel et Benarri ?** Elles sont en développement. Quand elles arriveront sur Google Play, leurs pages sur ce site indiqueront le lien et l'historique des versions.
 
 # Deutsch
 
@@ -1393,7 +1405,7 @@ EMIA ist eine Android-App, die Befunde, Laborwerte, Therapien, Impfungen, Schwan
 ## Batonkey | Automatische Weiterleitung von Benachrichtigungen
 URL: https://mpstudios.eu/de/batonkey/
 
-Batonkey ist eine Android-App, die die Benachrichtigungen des Telefons liest und ihren Inhalt nach Ihren Regeln an die Personen Ihrer Wahl weiterleitet: per E-Mail automatisch, auch bei ausgeschaltetem Bildschirm, oder per SMS, WhatsApp oder Telegram mit einem Tippen.
+Batonkey ist eine Android-App, die die Benachrichtigungen des Telefons liest und ihren Inhalt nach Ihren Regeln an die Personen Ihrer Wahl weiterleitet: per E-Mail und SMS automatisch, auch bei ausgeschaltetem Bildschirm, oder per WhatsApp oder Telegram.
 
 Host-Telefon: kostenloser Test, danach 59,99 € pro Jahr; Guest-Telefone: kostenlos
 
@@ -1417,9 +1429,12 @@ Host-Telefon: kostenloser Test, danach 59,99 € pro Jahr; Guest-Telefone: koste
 ### Häufige Fragen
 - **Wofür ist Batonkey gedacht?** Um den Inhalt einer Benachrichtigung automatisch an die Person weiterzuleiten, die ihn braucht, wenn die Benachrichtigung auf einem Telefon ankommt, das mehrere Personen nutzen: ein Büro, ein Geschäft, eine Familie.
 - **Was kostet die App?** Das Host-Telefon hat einen kostenlosen Test und kostet danach 59,99 € pro Jahr. Die Guest-Telefone der Kollegen sind immer kostenlos.
-- **Über welche Kanäle leitet sie weiter?** Per E-Mail automatisch, auch bei ausgeschaltetem Bildschirm; per SMS, WhatsApp und Telegram mit einem Tippen.
+- **Über welche Kanäle leitet sie weiter?** Per E-Mail und SMS automatisch, auch bei ausgeschaltetem Bildschirm; außerdem per WhatsApp und Telegram.
 - **Kann ich die Weiterleitung auf Arbeitszeiten beschränken?** Ja, mit dem Wochenplan der Regeln.
 - **Laufen die Benachrichtigungen über einen Server?** Nein. Batonkey liest die Benachrichtigungen nur auf dem Telefon und hat weder Konten noch Server des Entwicklers.
+
+### Versionsverlauf
+- 1.2.2 (3. Dezember 2026): Erste öffentliche Version bei Google Play. Bevor die App die Berechtigung zum SMS-Versand anfragt, erklärt sie, wofür sie sie nutzt: automatische Weiterleitung an die Nummern der Regeln und Reservierungsanfragen an das Host-Telefon, mit möglichen Kosten. Klarere Texte der Reservierungsnachrichten.
 
 ## Turbofuel | Wartung von Motorrad und Auto
 URL: https://mpstudios.eu/de/turbofuel/
@@ -1628,4 +1643,4 @@ Damit der Inhalt einer Android-Benachrichtigung automatisch bei einer anderen Pe
 - **Was passiert, wenn ich das Telefon wechsle?** Erstellen Sie auf dem alten Telefon eine Sicherung und stellen Sie sie auf dem neuen wieder her. Käufe bei Google Play bleiben mit Ihrem Google-Konto verknüpft: Installieren Sie die App mit demselben Konto neu, sind sie wieder da.
 - **Wie melde ich ein Problem oder wünsche mir eine Funktion?** Schreiben Sie mir an die E-Mail-Adresse auf der Seite Über mich. Ich antworte selbst, und die Meldungen fließen in die Updates ein.
 - **Warum sind manche Apps kostenpflichtig?** Ich verkaufe keine Daten und nutze keine Server: Der Preis bezahlt Entwicklung und Updates. Cifra gibt es kostenlos; EMIA und Batonkey haben eine kostenlose Testphase.
-- **Wann erscheinen Batonkey, Turbofuel und Benarri?** Sie sind in Entwicklung. Sobald sie bei Google Play erscheinen, zeigen ihre Seiten hier den Link und den Versionsverlauf.
+- **Wann erscheinen Turbofuel und Benarri?** Sie sind in Entwicklung. Sobald sie bei Google Play erscheinen, zeigen ihre Seiten hier den Link und den Versionsverlauf.
