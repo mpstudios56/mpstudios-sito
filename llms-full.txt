@@ -120,6 +120,34 @@ Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti
 ### Storico delle versioni
 - 1.2.2 (03/12/2026): Prima versione pubblica su Google Play. Prima di chiedere il permesso di inviare SMS, l'app spiega come lo usa: inoltro automatico ai numeri delle regole e richieste di prenotazione al telefono Host, con i possibili costi. Testo dei messaggi di prenotazione più chiaro.
 
+## Payfolio | Buste paga e CU
+URL: https://mpstudios.eu/payfolio/
+
+Payfolio è un'app Android che archivia le buste paga e la Certificazione Unica (CU) di chi lavora come dipendente in Italia. Legge i documenti, spiega le voci in parole semplici e controlla che gli importi tornino con il contratto collettivo e con la CU. I dati restano sul telefono, in un database cifrato.
+
+Gratuita; Plus 2,99 € al mese o 24,99 € l'anno, con 14 giorni di prova
+
+### Archivio
+- Buste paga e CU in un posto solo, divise per datore di lavoro e per anno, con ricerca per voce, mese o importo.
+- Import da PDF, da foto o dalla condivisione di email, WhatsApp e Drive. L'app legge i formati di Zucchetti, TeamSystem, ADP e Inaz e chiede conferma solo sui valori incerti.
+- Netto del mese, grafico degli ultimi 12 mesi con 13ª e 14ª, ferie, ROL e TFR.
+
+### Controlli
+- Ogni mese: minimo tabellare, scatti di anzianità, contributi INPS, IRPEF, straordinari, ferie e ROL.
+- Ogni riga ha un esito: OK, Da verificare o Anomalia. Se mancano dati ufficiali il controllo resta Da verificare e non dà mai un falso OK.
+- Somma dell'anno confrontata con la CU voce per voce, bozza di richiesta all'ufficio paghe, report PDF ed esportazione per il 730.
+
+### Privacy
+- Nessun account e nessun server con i tuoi dati: database cifrato sul telefono, chiave protetta dal sistema Android.
+- PIN obbligatorio, impronta facoltativa, blocco dopo 2 minuti in background, screenshot bloccati.
+- Backup in un file cifrato con una password scelta da te. Nessuna pubblicità e nessuna statistica di terze parti.
+
+### Domande frequenti
+- **Quali contratti controlla Payfolio?** Oggi il CCNL Terziario, Distribuzione e Servizi (Confcommercio), con le tabelle 2023-2027 del Testo Unico del 3/2/2026. Gli altri contratti arriveranno con gli aggiornamenti delle regole.
+- **I controlli sostituiscono il consulente del lavoro?** No. Gli esiti sono indicativi. Il report PDF serve proprio da portare al consulente o al sindacato.
+- **Cosa succede se dimentico il PIN?** Non si può recuperare, perché i dati sono cifrati. Per questo conviene fare ogni tanto un backup cifrato dal Profilo.
+- **Dove salva i dati?** Solo sul telefono, in un database cifrato. Il backup è un file cifrato che tieni tu.
+
 ## Turbofuel | Manutenzione di moto e auto
 URL: https://mpstudios.eu/turbofuel/
 
@@ -376,7 +404,7 @@ Per non dimenticare i richiami dei vaccini dei figli conviene segnare ogni data 
 - **Cosa succede se cambio telefono?** Fai un backup dal vecchio telefono e lo ripristini sul nuovo. Gli acquisti fatti su Google Play restano legati al tuo account Google: reinstallando l'app con lo stesso account li ritrovi.
 - **Come segnalo un problema o chiedo una funzione?** Scrivimi all'indirizzo email indicato nella pagina Chi sono. Rispondo io, e le segnalazioni finiscono negli aggiornamenti.
 - **Perché alcune app sono a pagamento?** Non vendo dati e non uso server: il prezzo paga lo sviluppo e gli aggiornamenti. Cifra ha una versione gratuita; EMIA e Batonkey hanno una prova gratuita.
-- **Quando escono Turbofuel e Benarri?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
+- **Quando escono Turbofuel, Benarri e Payfolio?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
 
 # English
 
@@ -497,6 +525,34 @@ Host phone: free trial, then €59.99 a year; Guest phones: free
 
 ### Version history
 - 1.2.2 (3 December 2026): First public release on Google Play. Before asking for permission to send SMS, the app explains how it uses it: automatic forwarding to the numbers in your rules and booking requests to the Host phone, with possible costs. Clearer booking message text.
+
+## Payfolio | Payslips and tax certificate
+URL: https://mpstudios.eu/en/payfolio/
+
+Payfolio is an Android app that stores the payslips and the annual tax certificate (Certificazione Unica, CU) of employees in Italy. It reads the documents, explains each item in plain words and checks that the amounts match the national collective agreement and the CU. Data stays on the phone, in an encrypted database.
+
+Free; Plus €2.99 a month or €24.99 a year, with a 14-day trial
+
+### Archive
+- Payslips and CU in one place, grouped by employer and year, searchable by item, month or amount.
+- Import from PDF, photo or sharing from email, WhatsApp and Drive. The app reads the Zucchetti, TeamSystem, ADP and Inaz formats and asks you to confirm only uncertain values.
+- Monthly net pay, a 12-month chart with 13th and 14th month pay, leave, ROL hours and severance pay (TFR).
+
+### Checks
+- Every month: minimum pay, seniority increments, INPS contributions, income tax, overtime, leave and ROL.
+- Each line gets a result: OK, To verify or Anomaly. When official data is missing the check stays To verify and never gives a false OK.
+- Yearly totals compared with the CU item by item, a draft request for the payroll office, a PDF report and an export for the 730 tax return.
+
+### Privacy
+- No account and no server holding your data: encrypted database on the phone, key protected by Android.
+- Mandatory PIN, optional fingerprint, lock after 2 minutes in the background, screenshots blocked.
+- Backup in a file encrypted with a password you choose. No ads and no third-party analytics.
+
+### Frequently asked questions
+- **Which agreements does Payfolio check?** Today the CCNL Terziario, Distribuzione e Servizi (Confcommercio), with the 2023-2027 tables of the consolidated text of 3/2/2026. Other agreements will come with rule updates.
+- **Do the checks replace a payroll consultant?** No. The results are indicative. The PDF report is meant to be taken to a consultant or a trade union.
+- **What if I forget the PIN?** It cannot be recovered, because the data is encrypted. That is why an encrypted backup from the Profile now and then is a good idea.
+- **Where is the data stored?** Only on the phone, in an encrypted database. The backup is an encrypted file that you keep.
 
 ## Turbofuel | Motorbike and car maintenance
 URL: https://mpstudios.eu/en/turbofuel/
@@ -754,7 +810,7 @@ To keep track of your children's vaccine boosters, put every date in your phone 
 - **What happens if I change phone?** Make a backup on the old phone and restore it on the new one. Purchases made on Google Play stay linked to your Google account: reinstall the app with the same account and they are there.
 - **How do I report a problem or ask for a feature?** Write to the email address on the About page. I answer myself, and reports end up in the updates.
 - **Why are some apps paid?** I don't sell data and don't use servers: the price pays for development and updates. Cifra has a free version; EMIA and Batonkey have a free trial.
-- **When will Turbofuel and Benarri be out?** They are in development. When they reach Google Play, their pages on this site will carry the link and the version history.
+- **When will Turbofuel, Benarri and Payfolio be out?** They are in development. When they reach Google Play, their pages on this site will carry the link and the version history.
 
 # Español
 
@@ -875,6 +931,34 @@ Teléfono Host: prueba gratuita, después 59,99 € al año; Teléfonos Guest: g
 
 ### Historial de versiones
 - 1.2.2 (3 de diciembre de 2026): Primera versión pública en Google Play. Antes de pedir el permiso para enviar SMS, la app explica cómo lo usa: reenvío automático a los números de las reglas y solicitudes de reserva al teléfono Host, con los posibles costes. Texto de los mensajes de reserva más claro.
+
+## Payfolio | Nóminas y certificado fiscal
+URL: https://mpstudios.eu/es/payfolio/
+
+Payfolio es una app Android que archiva las nóminas y la Certificazione Unica (CU), el certificado fiscal anual, de quien trabaja por cuenta ajena en Italia. Lee los documentos, explica cada concepto con palabras sencillas y comprueba que los importes cuadren con el convenio colectivo y con la CU. Los datos se quedan en el teléfono, en una base de datos cifrada.
+
+Gratuita; Plus 2,99 € al mes o 24,99 € al año, con 14 días de prueba
+
+### Archivo
+- Nóminas y CU en un solo lugar, por empleador y por año, con búsqueda por concepto, mes o importe.
+- Importación desde PDF, foto o compartiendo desde correo, WhatsApp y Drive. La app lee los formatos de Zucchetti, TeamSystem, ADP e Inaz y pide confirmar solo los valores dudosos.
+- Neto del mes, gráfico de los últimos 12 meses con pagas extra, vacaciones, horas ROL y TFR.
+
+### Comprobaciones
+- Cada mes: salario mínimo, trienios, cotizaciones INPS, IRPEF, horas extra, vacaciones y ROL.
+- Cada fila tiene un resultado: OK, Por verificar o Anomalía. Si faltan datos oficiales la comprobación queda Por verificar y nunca da un falso OK.
+- Suma del año comparada con la CU concepto por concepto, borrador de solicitud a la oficina de nóminas, informe PDF y exportación para la declaración 730.
+
+### Privacidad
+- Sin cuenta y sin servidores con tus datos: base de datos cifrada en el teléfono, clave protegida por Android.
+- PIN obligatorio, huella opcional, bloqueo tras 2 minutos en segundo plano, capturas de pantalla bloqueadas.
+- Copia de seguridad en un archivo cifrado con una contraseña elegida por ti. Sin publicidad y sin estadísticas de terceros.
+
+### Preguntas frecuentes
+- **¿Qué convenios comprueba Payfolio?** Hoy el CCNL Terziario, Distribuzione e Servizi (Confcommercio), con las tablas 2023-2027 del texto único del 3/2/2026. Los demás convenios llegarán con las actualizaciones de reglas.
+- **¿Las comprobaciones sustituyen a un asesor laboral?** No. Los resultados son orientativos. El informe PDF sirve precisamente para llevarlo al asesor o al sindicato.
+- **¿Qué pasa si olvido el PIN?** No se puede recuperar, porque los datos están cifrados. Por eso conviene hacer de vez en cuando una copia cifrada desde el Perfil.
+- **¿Dónde guarda los datos?** Solo en el teléfono, en una base de datos cifrada. La copia de seguridad es un archivo cifrado que guardas tú.
 
 ## Turbofuel | Mantenimiento de motos y coches
 URL: https://mpstudios.eu/es/turbofuel/
@@ -1132,7 +1216,7 @@ Para no olvidar las dosis de refuerzo de las vacunas de tus hijos, anota cada fe
 - **¿Qué pasa si cambio de teléfono?** Haces una copia en el teléfono antiguo y la restauras en el nuevo. Las compras en Google Play quedan vinculadas a tu cuenta de Google: al reinstalar la app con la misma cuenta, las recuperas.
 - **¿Cómo informo de un problema o pido una función?** Escríbeme a la dirección de correo de la página Sobre mí. Respondo yo, y los avisos acaban en las actualizaciones.
 - **¿Por qué algunas apps son de pago?** No vendo datos ni uso servidores: el precio paga el desarrollo y las actualizaciones. Cifra tiene una versión gratuita; EMIA y Batonkey tienen una prueba gratuita.
-- **¿Cuándo salen Turbofuel y Benarri?** Están en desarrollo. Cuando lleguen a Google Play, sus páginas en este sitio mostrarán el enlace y el historial de versiones.
+- **¿Cuándo salen Turbofuel, Benarri y Payfolio?** Están en desarrollo. Cuando lleguen a Google Play, sus páginas en este sitio mostrarán el enlace y el historial de versiones.
 
 # Français
 
@@ -1253,6 +1337,34 @@ Téléphone Host : essai gratuit, puis 59,99 € par an; Téléphones Guest : gr
 
 ### Historique des versions
 - 1.2.2 (3 décembre 2026): Première version publique sur Google Play. Avant de demander l'autorisation d'envoyer des SMS, l'application explique comment elle l'utilise : transfert automatique vers les numéros des règles et demandes de réservation au téléphone Host, avec les coûts possibles. Texte des messages de réservation plus clair.
+
+## Payfolio | Bulletins de paie et attestation fiscale
+URL: https://mpstudios.eu/fr/payfolio/
+
+Payfolio est une application Android qui archive les bulletins de paie et la Certificazione Unica (CU), l'attestation fiscale annuelle, des salariés en Italie. Elle lit les documents, explique chaque ligne simplement et vérifie que les montants correspondent à la convention collective et à la CU. Les données restent sur le téléphone, dans une base chiffrée.
+
+Gratuite ; Plus 2,99 € par mois ou 24,99 € par an, avec 14 jours d'essai
+
+### Archive
+- Bulletins et CU au même endroit, classés par employeur et par année, avec recherche par ligne, mois ou montant.
+- Import depuis un PDF, une photo ou un partage depuis l'e-mail, WhatsApp et Drive. L'app lit les formats Zucchetti, TeamSystem, ADP et Inaz et ne demande de confirmer que les valeurs incertaines.
+- Net du mois, graphique des 12 derniers mois avec 13e et 14e mois, congés, heures ROL et TFR.
+
+### Contrôles
+- Chaque mois : salaire minimum, ancienneté, cotisations INPS, IRPEF, heures supplémentaires, congés et ROL.
+- Chaque ligne a un résultat : OK, À vérifier ou Anomalie. Si des données officielles manquent, le contrôle reste À vérifier et ne donne jamais un faux OK.
+- Total de l'année comparé à la CU ligne par ligne, brouillon de demande au service paie, rapport PDF et export pour la déclaration 730.
+
+### Confidentialité
+- Aucun compte et aucun serveur avec vos données : base chiffrée sur le téléphone, clé protégée par Android.
+- Code PIN obligatoire, empreinte facultative, verrouillage après 2 minutes en arrière-plan, captures d'écran bloquées.
+- Sauvegarde dans un fichier chiffré avec un mot de passe choisi par vous. Aucune publicité et aucune statistique tierce.
+
+### Questions fréquentes
+- **Quelles conventions Payfolio contrôle-t-elle ?** Aujourd'hui le CCNL Terziario, Distribuzione e Servizi (Confcommercio), avec les grilles 2023-2027 du texte unique du 3/2/2026. Les autres conventions arriveront avec les mises à jour des règles.
+- **Les contrôles remplacent-ils un conseiller en paie ?** Non. Les résultats sont indicatifs. Le rapport PDF sert justement à le montrer au conseiller ou au syndicat.
+- **Que se passe-t-il si j'oublie le code PIN ?** Il ne peut pas être récupéré, car les données sont chiffrées. Il vaut donc mieux faire de temps en temps une sauvegarde chiffrée depuis le Profil.
+- **Où sont stockées les données ?** Uniquement sur le téléphone, dans une base chiffrée. La sauvegarde est un fichier chiffré que vous gardez.
 
 ## Turbofuel | Entretien des motos et voitures
 URL: https://mpstudios.eu/fr/turbofuel/
@@ -1510,7 +1622,7 @@ Pour ne pas oublier les rappels des vaccins de vos enfants, notez chaque date da
 - **Que se passe-t-il si je change de téléphone ?** Faites une sauvegarde sur l'ancien téléphone et restaurez-la sur le nouveau. Les achats sur Google Play restent liés à votre compte Google : en réinstallant l'application avec le même compte, vous les retrouvez.
 - **Comment signaler un problème ou demander une fonction ?** Écrivez-moi à l'adresse e-mail indiquée sur la page À propos. Je réponds moi-même, et les signalements aboutissent dans les mises à jour.
 - **Pourquoi certaines applications sont-elles payantes ?** Je ne vends pas de données et n'utilise pas de serveurs : le prix paie le développement et les mises à jour. Cifra a une version gratuite ; EMIA et Batonkey ont un essai gratuit.
-- **Quand sortent Turbofuel et Benarri ?** Elles sont en développement. Quand elles arriveront sur Google Play, leurs pages sur ce site indiqueront le lien et l'historique des versions.
+- **Quand sortent Turbofuel, Benarri et Payfolio ?** Elles sont en développement. Quand elles arriveront sur Google Play, leurs pages sur ce site indiqueront le lien et l'historique des versions.
 
 # Deutsch
 
@@ -1631,6 +1743,34 @@ Host-Telefon: kostenloser Test, danach 59,99 € pro Jahr; Guest-Telefone: koste
 
 ### Versionsverlauf
 - 1.2.2 (3. Dezember 2026): Erste öffentliche Version bei Google Play. Bevor die App die Berechtigung zum SMS-Versand anfragt, erklärt sie, wofür sie sie nutzt: automatische Weiterleitung an die Nummern der Regeln und Reservierungsanfragen an das Host-Telefon, mit möglichen Kosten. Klarere Texte der Reservierungsnachrichten.
+
+## Payfolio | Gehaltsabrechnungen und Steuerbescheinigung
+URL: https://mpstudios.eu/de/payfolio/
+
+Payfolio ist eine Android-App, die Gehaltsabrechnungen und die Certificazione Unica (CU), die jährliche Steuerbescheinigung, von Angestellten in Italien archiviert. Sie liest die Dokumente, erklärt jede Position in einfachen Worten und prüft, ob die Beträge zum Tarifvertrag und zur CU passen. Die Daten bleiben auf dem Telefon, in einer verschlüsselten Datenbank.
+
+Kostenlos; Plus 2,99 € im Monat oder 24,99 € im Jahr, mit 14 Tagen Testzeit
+
+### Archiv
+- Abrechnungen und CU an einem Ort, nach Arbeitgeber und Jahr geordnet, mit Suche nach Position, Monat oder Betrag.
+- Import aus PDF, Foto oder Teilen aus E-Mail, WhatsApp und Drive. Die App liest die Formate von Zucchetti, TeamSystem, ADP und Inaz und fragt nur bei unsicheren Werten nach.
+- Netto des Monats, Diagramm der letzten 12 Monate mit 13. und 14. Gehalt, Urlaub, ROL-Stunden und Abfindungsrückstellung (TFR).
+
+### Prüfungen
+- Jeden Monat: Mindestlohn, Dienstalterszulagen, INPS-Beiträge, Einkommensteuer, Überstunden, Urlaub und ROL.
+- Jede Zeile hat ein Ergebnis: OK, Zu prüfen oder Auffällig. Fehlen offizielle Daten, bleibt die Prüfung auf Zu prüfen und meldet nie ein falsches OK.
+- Jahressumme mit der CU Position für Position verglichen, Entwurf einer Anfrage an die Lohnbuchhaltung, PDF-Bericht und Export für die Steuererklärung 730.
+
+### Datenschutz
+- Kein Konto und kein Server mit Ihren Daten: verschlüsselte Datenbank auf dem Telefon, Schlüssel durch Android geschützt.
+- PIN Pflicht, Fingerabdruck optional, Sperre nach 2 Minuten im Hintergrund, Screenshots blockiert.
+- Backup in einer Datei, verschlüsselt mit einem Passwort Ihrer Wahl. Keine Werbung und keine Statistik von Dritten.
+
+### Häufige Fragen
+- **Welche Tarifverträge prüft Payfolio?** Derzeit den CCNL Terziario, Distribuzione e Servizi (Confcommercio) mit den Tabellen 2023-2027 des Einheitstextes vom 3.2.2026. Weitere Verträge folgen mit den Regel-Updates.
+- **Ersetzen die Prüfungen einen Lohnberater?** Nein. Die Ergebnisse sind Richtwerte. Der PDF-Bericht ist gerade dafür gedacht, ihn einem Berater oder der Gewerkschaft zu zeigen.
+- **Was passiert, wenn ich die PIN vergesse?** Sie lässt sich nicht wiederherstellen, weil die Daten verschlüsselt sind. Deshalb lohnt sich ab und zu ein verschlüsseltes Backup im Profil.
+- **Wo werden die Daten gespeichert?** Nur auf dem Telefon, in einer verschlüsselten Datenbank. Das Backup ist eine verschlüsselte Datei, die Sie selbst aufbewahren.
 
 ## Turbofuel | Wartung von Motorrad und Auto
 URL: https://mpstudios.eu/de/turbofuel/
@@ -1888,4 +2028,4 @@ Damit Sie keine Auffrischimpfung Ihrer Kinder vergessen, tragen Sie jeden Termin
 - **Was passiert, wenn ich das Telefon wechsle?** Erstellen Sie auf dem alten Telefon eine Sicherung und stellen Sie sie auf dem neuen wieder her. Käufe bei Google Play bleiben mit Ihrem Google-Konto verknüpft: Installieren Sie die App mit demselben Konto neu, sind sie wieder da.
 - **Wie melde ich ein Problem oder wünsche mir eine Funktion?** Schreiben Sie mir an die E-Mail-Adresse auf der Seite Über mich. Ich antworte selbst, und die Meldungen fließen in die Updates ein.
 - **Warum sind manche Apps kostenpflichtig?** Ich verkaufe keine Daten und nutze keine Server: Der Preis bezahlt Entwicklung und Updates. Cifra gibt es kostenlos; EMIA und Batonkey haben eine kostenlose Testphase.
-- **Wann erscheinen Turbofuel und Benarri?** Sie sind in Entwicklung. Sobald sie bei Google Play erscheinen, zeigen ihre Seiten hier den Link und den Versionsverlauf.
+- **Wann erscheinen Turbofuel, Benarri und Payfolio?** Sie sind in Entwicklung. Sobald sie bei Google Play erscheinen, zeigen ihre Seiten hier den Link und den Versionsverlauf.

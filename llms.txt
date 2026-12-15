@@ -6,6 +6,7 @@
 - [Cifra e Cifra+](https://mpstudios.eu/cifra/): Cifra è un'app Android per le finanze personali: conti, movimenti, budget e report restano sul telefono. Non chiede account, non mostra pubblicità e non usa server dello sviluppatore. Prezzo: Cifra gratuita; Cifra+ 5,99 €, pagamento unico. Stato: Su Google Play. Ultima versione: 2.5.0 (19/11/2026).
 - [EMIA](https://mpstudios.eu/emia/): EMIA è un'app Android che tiene in ordine referti, analisi, terapie, vaccini, gravidanza, scadenze e appuntamenti di tutta la famiglia, amici a 4 zampe compresi. I dati restano sul telefono. Prezzo: Prova gratuita di 60 giorni; da 14,99 € l'anno o 29,99 € una tantum. Stato: Su Google Play. Ultima versione: 1.4.0 (20/11/2026).
 - [Batonkey](https://mpstudios.eu/batonkey/): Batonkey è un'app Android che legge le notifiche del telefono e ne inoltra il contenuto alle persone che scegli tu, secondo regole decise da te: via email e SMS in automatico, anche a schermo spento, oppure via WhatsApp o Telegram. Prezzo: Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti. Stato: Su Google Play. Ultima versione: 1.2.2 (03/12/2026).
+- [Payfolio](https://mpstudios.eu/payfolio/): Payfolio è un'app Android che archivia le buste paga e la Certificazione Unica (CU) di chi lavora come dipendente in Italia. Legge i documenti, spiega le voci in parole semplici e controlla che gli importi tornino con il contratto collettivo e con la CU. I dati restano sul telefono, in un database cifrato. Prezzo: Gratuita; Plus 2,99 € al mese o 24,99 € l'anno, con 14 giorni di prova. Stato: In sviluppo.
 - [Turbofuel](https://mpstudios.eu/turbofuel/): Turbofuel è un'app Android per la manutenzione di moto, scooter, auto e furgoni: mostra cosa è a posto, cosa è vicino e cosa è scaduto, con storico degli interventi, scadenze e documenti del mezzo. Prezzo: Moto e scooter gratuiti; auto e furgoni nella versione PRO. Stato: In sviluppo.
 - [Benarri](https://mpstudios.eu/benarri/): Benarri è una guida digitale per gli ospiti di una casa vacanza: Wi-Fi, chiavi, regole, parcheggio, contatti, bus ed emergenze in cinque lingue. Sostituisce il raccoglitore cartaceo e i lunghi messaggi su WhatsApp. Prezzo: Benarri per gli ospiti: gratuita; Benarri Host: a pagamento. Stato: In sviluppo.
 
@@ -43,7 +44,7 @@
 - **Cosa succede se cambio telefono?** Fai un backup dal vecchio telefono e lo ripristini sul nuovo. Gli acquisti fatti su Google Play restano legati al tuo account Google: reinstallando l'app con lo stesso account li ritrovi.
 - **Come segnalo un problema o chiedo una funzione?** Scrivimi all'indirizzo email indicato nella pagina Chi sono. Rispondo io, e le segnalazioni finiscono negli aggiornamenti.
 - **Perché alcune app sono a pagamento?** Non vendo dati e non uso server: il prezzo paga lo sviluppo e gli aggiornamenti. Cifra ha una versione gratuita; EMIA e Batonkey hanno una prova gratuita.
-- **Quando escono Turbofuel e Benarri?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
+- **Quando escono Turbofuel, Benarri e Payfolio?** Sono in sviluppo. Quando escono su Google Play, le loro pagine su questo sito riportano il link e lo storico delle versioni.
 
 ## Domande frequenti: Cifra e Cifra+
 - **Cifra è gratuita?** Sì. Cifra è gratuita e senza pubblicità. Cifra+ costa 5,99 € con un pagamento unico su Google Play, senza abbonamento.
@@ -65,6 +66,12 @@
 - **Su quali canali inoltra?** Email e SMS in automatico, anche a schermo spento; inoltre WhatsApp e Telegram.
 - **Posso limitare l'inoltro agli orari di lavoro?** Sì, con il calendario settimanale delle regole.
 - **Le notifiche passano da un server?** No. Batonkey legge le notifiche solo sul telefono e non ha account né server dello sviluppatore.
+
+## Domande frequenti: Payfolio
+- **Quali contratti controlla Payfolio?** Oggi il CCNL Terziario, Distribuzione e Servizi (Confcommercio), con le tabelle 2023-2027 del Testo Unico del 3/2/2026. Gli altri contratti arriveranno con gli aggiornamenti delle regole.
+- **I controlli sostituiscono il consulente del lavoro?** No. Gli esiti sono indicativi. Il report PDF serve proprio da portare al consulente o al sindacato.
+- **Cosa succede se dimentico il PIN?** Non si può recuperare, perché i dati sono cifrati. Per questo conviene fare ogni tanto un backup cifrato dal Profilo.
+- **Dove salva i dati?** Solo sul telefono, in un database cifrato. Il backup è un file cifrato che tieni tu.
 
 ## Domande frequenti: Turbofuel
 - **Per quali mezzi funziona Turbofuel?** Moto, scooter, auto e furgoni. Moto e scooter sono gratuiti; auto e furgoni sono nella versione PRO.

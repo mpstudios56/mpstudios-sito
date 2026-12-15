@@ -254,3 +254,5 @@ h1,h2,h3{font-family:"Space Grotesk",Inter,system-ui,sans-serif;font-weight:700;
 .t-cifra .top{box-shadow:inset 0 -3px 0 var(--gl)}
 
 .vcert{display:grid;grid-template-columns:minmax(0,420px) 1fr;gap:48px;align-items:center;padding-top:56px;padding-bottom:56px}.vcert img{width:100%;height:auto;display:block;border-radius:8px;-webkit-user-drag:none;user-select:none}.vcert p{font-size:1.1rem}@media (max-width:700px){.vcert{grid-template-columns:1fr;gap:24px}}
+
+.t-payfolio{--dk:#1D0A2E;--ac:#E8574A;--acd:#C2433A;--tn:#F6EEF8;--ln:#E3CFE9}
