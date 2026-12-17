@@ -40,6 +40,8 @@ Cifra gratuita; Cifra+ 5,99 €, pagamento unico
 - **Posso importare i movimenti da un'altra app?** Sì, da file CSV e QIF. Cifra esporta negli stessi formati.
 
 ### Storico delle versioni
+- 2.5.2 (17/12/2026): Progetti, località e beneficiari: toccando il campo compare subito l'elenco, con i più usati in cima; anche durante la ricerca i risultati sono ordinati per uso.
+- 2.5.1 (25/11/2026): Filtri: applicare o togliere un filtro nei Movimenti è immediato anche con molti movimenti; prima poteva richiedere diversi secondi e bloccare l'app.
 - 2.5.0 (19/11/2026): Prima versione di Cifra+ in produzione su Google Play. Movimenti: quando si apre o si chiude un anno, la rotellina di caricamento non resta più a lungo sullo schermo.
 - 2.4.9 (12/11/2026): Movimenti: chiudere un anno nell'elenco è immediato anche con molti anni di movimenti; prima l'app poteva bloccarsi.
 - 2.4.5 (23/10/2026): Backup: le copie sono elencate nella pagina del backup e si ripristinano o cancellano con un tocco; il backup completo contiene anche le foto. Un backup di Cifra+ si ripristina anche su Cifra, con l'elenco delle parti escluse. Movimenti collegati: opzione per mantenere l'importo di ogni modello. Pianificatore: ordine dai più recenti o dai più vecchi. Ricerca: progetti, beneficiari e luoghi più usati compaiono per primi.
@@ -446,6 +448,8 @@ Cifra free; Cifra+ €5.99, one-time purchase
 - **Can I import transactions from another app?** Yes, from CSV and QIF files. Cifra exports in the same formats.
 
 ### Version history
+- 2.5.2 (17 December 2026): Projects, places and payees: touching the field shows the list at once, most used first; while searching, the results are ordered by use too.
+- 2.5.1 (25 November 2026): Filters: applying or clearing a filter in Transactions is instant even with many entries; before, it could take several seconds and freeze the app.
 - 2.5.0 (19 November 2026): First production release of Cifra+ on Google Play. Transactions: when a year is opened or folded, the loading wheel no longer stays on screen for long.
 - 2.4.9 (12 November 2026): Transactions: folding a year in the list is instant even with many years of entries; before, the app could freeze.
 - 2.4.5 (23 October 2026): Backup: copies are listed on the backup page and restored or deleted with a tap; the full backup now includes photos. A Cifra+ backup can be restored on Cifra, with a list of the parts left out. Linked transactions: option to keep each template's amount. Planner: sort from newest or oldest. Search: the most used projects, payees and places appear first.
@@ -852,6 +856,8 @@ Cifra gratuita; Cifra+ 5,99 €, pago único
 - **¿Puedo importar los movimientos de otra app?** Sí, desde archivos CSV y QIF. Cifra exporta en los mismos formatos.
 
 ### Historial de versiones
+- 2.5.2 (17 de diciembre de 2026): Proyectos, lugares y beneficiarios: al tocar el campo aparece enseguida la lista, con los más usados arriba; también durante la búsqueda los resultados se ordenan por uso.
+- 2.5.1 (25 de noviembre de 2026): Filtros: aplicar o quitar un filtro en Movimientos es inmediato incluso con muchos movimientos; antes podía tardar varios segundos y bloquear la app.
 - 2.5.0 (19 de noviembre de 2026): Primera versión de Cifra+ en producción en Google Play. Movimientos: al abrir o plegar un año, la rueda de carga ya no se queda mucho tiempo en pantalla.
 - 2.4.9 (12 de noviembre de 2026): Movimientos: plegar un año en la lista es inmediato incluso con muchos años de movimientos; antes la app podía bloquearse.
 - 2.4.5 (23 de octubre de 2026): Copia de seguridad: las copias aparecen en su página y se restauran o borran con un toque; la copia completa incluye también las fotos. Una copia de Cifra+ se puede restaurar en Cifra, con la lista de las partes excluidas. Movimientos vinculados: opción para mantener el importe de cada plantilla. Planificador: orden de los más recientes o de los más antiguos. Búsqueda: los proyectos, beneficiarios y lugares más usados aparecen primero.
@@ -1258,6 +1264,8 @@ Cifra gratuite; Cifra+ 5,99 €, achat unique
 - **Puis-je importer les opérations d'une autre application ?** Oui, depuis des fichiers CSV et QIF. Cifra exporte dans les mêmes formats.
 
 ### Historique des versions
+- 2.5.2 (17 décembre 2026): Projets, lieux et bénéficiaires : en touchant le champ, la liste apparaît tout de suite, les plus utilisés en premier ; pendant la recherche aussi, les résultats sont triés par utilisation.
+- 2.5.1 (25 novembre 2026): Filtres : appliquer ou retirer un filtre dans les Opérations est immédiat même avec beaucoup d'opérations ; auparavant cela pouvait prendre plusieurs secondes et bloquer l'application.
 - 2.5.0 (19 novembre 2026): Première version de Cifra+ en production sur Google Play. Opérations : quand on ouvre ou replie une année, l'indicateur de chargement ne reste plus longtemps à l'écran.
 - 2.4.9 (12 novembre 2026): Opérations : replier une année dans la liste est immédiat même avec de nombreuses années d'opérations ; auparavant l'application pouvait se bloquer.
 - 2.4.5 (23 octobre 2026): Sauvegarde : les copies sont listées sur la page de sauvegarde et se restaurent ou se suppriment d'un geste ; la sauvegarde complète inclut aussi les photos. Une sauvegarde de Cifra+ se restaure aussi sur Cifra, avec la liste des parties exclues. Opérations liées : option pour conserver le montant de chaque modèle. Planificateur : tri des plus récentes ou des plus anciennes. Recherche : les projets, bénéficiaires et lieux les plus utilisés apparaissent en premier.
@@ -1664,6 +1672,8 @@ Cifra kostenlos; Cifra+ 5,99 €, Einmalkauf
 - **Kann ich Buchungen aus einer anderen App importieren?** Ja, aus CSV- und QIF-Dateien. Cifra exportiert in denselben Formaten.
 
 ### Versionsverlauf
+- 2.5.2 (17. Dezember 2026): Projekte, Orte und Empfänger: Beim Antippen des Feldes erscheint sofort die Liste, die meistgenutzten oben; auch bei der Suche sind die Ergebnisse nach Nutzung sortiert.
+- 2.5.1 (25. November 2026): Filter: Einen Filter in den Buchungen setzen oder entfernen geht sofort, auch bei vielen Buchungen; vorher konnte es mehrere Sekunden dauern und die App blockieren.
 - 2.5.0 (19. November 2026): Erste Produktionsversion von Cifra+ bei Google Play. Buchungen: Beim Öffnen oder Zuklappen eines Jahres bleibt das Ladesymbol nicht mehr lange auf dem Bildschirm.
 - 2.4.9 (12. November 2026): Buchungen: Ein Jahr in der Liste zuzuklappen geht sofort, auch bei vielen Jahren an Buchungen; vorher konnte die App hängen bleiben.
 - 2.4.5 (23. Oktober 2026): Sicherung: Die Kopien stehen auf der Sicherungsseite und lassen sich mit einem Tippen wiederherstellen oder löschen; die vollständige Sicherung enthält auch die Fotos. Eine Cifra+-Sicherung lässt sich auch in Cifra wiederherstellen, mit einer Liste der ausgelassenen Teile. Verknüpfte Buchungen: Option, den Betrag jeder Vorlage beizubehalten. Planer: Sortierung nach neuesten oder ältesten. Suche: die meistgenutzten Projekte, Empfänger und Orte erscheinen zuerst.
