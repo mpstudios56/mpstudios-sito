@@ -125,30 +125,30 @@ Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti
 ## Payfolio | Buste paga e CU
 URL: https://mpstudios.eu/payfolio/
 
-Payfolio è un'app Android che archivia le buste paga e la Certificazione Unica (CU) di chi lavora come dipendente in Italia. Legge i documenti, spiega le voci in parole semplici e controlla che gli importi tornino con il contratto collettivo e con la CU. I dati restano sul telefono, in un database cifrato.
+Payfolio è un'app Android che archivia le buste paga e la Certificazione Unica (CU) di chi lavora come dipendente in Italia. Legge i documenti, spiega le voci in parole semplici e controlla che gli importi tornino con il contratto collettivo, con le regole fiscali e con la CU. I dati restano sul telefono, in un database cifrato.
 
 Gratuita; Plus 2,99 € al mese o 24,99 € l'anno, con 14 giorni di prova
 
 ### Archivio
-- Buste paga e CU in un posto solo, divise per datore di lavoro e per anno, con ricerca per voce, mese o importo.
-- Import da PDF, da foto o dalla condivisione di email, WhatsApp e Drive. L'app legge i formati di Zucchetti, TeamSystem, ADP e Inaz e chiede conferma solo sui valori incerti.
-- Netto del mese, grafico degli ultimi 12 mesi con 13ª e 14ª, ferie, ROL e TFR.
+- Buste paga e CU in un posto solo, divise per datore di lavoro e per anno, con ricerca per voce, mese o importo e un filtro che raccoglie tutte le voci una tantum.
+- Import con la fotocamera, che legge i valori dal vivo, da PDF o foto, anche un anno intero insieme, o condividendo l'allegato da email e WhatsApp. Anche la CU si importa dal PDF.
+- Netto del mese confrontato con il mese prima a parità di voci, senza premi e voci una tantum che falserebbero il confronto. Ferie, permessi ROL, ex festività, TFR e fondo pensione.
 
 ### Controlli
-- Ogni mese: minimo tabellare, scatti di anzianità, contributi INPS, IRPEF, straordinari, ferie e ROL.
-- Ogni riga ha un esito: OK, Da verificare o Anomalia. Se mancano dati ufficiali il controllo resta Da verificare e non dà mai un falso OK.
-- Somma dell'anno confrontata con la CU voce per voce, bozza di richiesta all'ufficio paghe, report PDF ed esportazione per il 730.
+- Ogni mese: minimo tabellare, scatti di anzianità, contributi INPS, IRPEF e detrazioni, straordinari, ferie e ROL, con le tabelle di 34 contratti collettivi tra i più diffusi.
+- Ogni riga ha un esito: OK, Da verificare o Anomalia. Se mancano dati ufficiali il controllo resta non verificabile e non dà mai un falso OK.
+- Somma dell'anno confrontata con la CU voce per voce, avvisi se l'azienda versa al fondo pensione meno del previsto, richiesta all'ufficio paghe, report PDF ed esportazione per il 730.
 
 ### Privacy
-- Nessun account e nessun server con i tuoi dati: database cifrato sul telefono, chiave protetta dal sistema Android.
-- PIN obbligatorio, impronta facoltativa, blocco dopo 2 minuti in background, screenshot bloccati.
-- Backup in un file cifrato con una password scelta da te. Nessuna pubblicità e nessuna statistica di terze parti.
+- Nessun account, nessun server dello sviluppatore: database cifrato AES-256 sul telefono, chiave protetta da Android.
+- PIN e impronta facoltativi, chiusura automatica dopo 2 minuti in background.
+- Backup cifrato con una tua password, su file o su Google Drive, dove l'app vede solo i file che crea lei. Nessuna pubblicità e nessuna statistica.
 
 ### Domande frequenti
-- **Quali contratti controlla Payfolio?** Oggi il CCNL Terziario, Distribuzione e Servizi (Confcommercio), con le tabelle 2023-2027 del Testo Unico del 3/2/2026. Gli altri contratti arriveranno con gli aggiornamenti delle regole.
+- **Quali contratti controlla Payfolio?** Le tabelle dei minimi sono incluse per 34 contratti collettivi tra i più diffusi: commercio, metalmeccanici, turismo, pubblici esercizi, edilizia, sanità, pubblico impiego, grafica ed editoria e altri. Dove le tabelle di un anno non sono ancora complete il controllo resta non verificabile.
 - **I controlli sostituiscono il consulente del lavoro?** No. Gli esiti sono indicativi. Il report PDF serve proprio da portare al consulente o al sindacato.
-- **Cosa succede se dimentico il PIN?** Non si può recuperare, perché i dati sono cifrati. Per questo conviene fare ogni tanto un backup cifrato dal Profilo.
-- **Dove salva i dati?** Solo sul telefono, in un database cifrato. Il backup è un file cifrato che tieni tu.
+- **In quali lingue è disponibile?** Italiano, inglese, spagnolo, francese, tedesco, rumeno, arabo e ucraino.
+- **Dove salva i dati?** Solo sul telefono, in un database cifrato. Il backup è un file cifrato con una password scelta da te, da tenere su file o su Google Drive.
 
 ## Turbofuel | Manutenzione di moto e auto
 URL: https://mpstudios.eu/turbofuel/
@@ -533,30 +533,30 @@ Host phone: free trial, then €59.99 a year; Guest phones: free
 ## Payfolio | Payslips and tax certificate
 URL: https://mpstudios.eu/en/payfolio/
 
-Payfolio is an Android app that stores the payslips and the annual tax certificate (Certificazione Unica, CU) of employees in Italy. It reads the documents, explains each item in plain words and checks that the amounts match the national collective agreement and the CU. Data stays on the phone, in an encrypted database.
+Payfolio is an Android app that stores the payslips and the annual tax certificate (Certificazione Unica, CU) of employees in Italy. It reads the documents, explains each item in plain words and checks that the amounts match the national collective agreement, the tax rules and the CU. Data stays on the phone, in an encrypted database.
 
 Free; Plus €2.99 a month or €24.99 a year, with a 14-day trial
 
 ### Archive
-- Payslips and CU in one place, grouped by employer and year, searchable by item, month or amount.
-- Import from PDF, photo or sharing from email, WhatsApp and Drive. The app reads the Zucchetti, TeamSystem, ADP and Inaz formats and asks you to confirm only uncertain values.
-- Monthly net pay, a 12-month chart with 13th and 14th month pay, leave, ROL hours and severance pay (TFR).
+- Payslips and CU in one place, grouped by employer and year, searchable by item, month or amount, with a filter that gathers every one-off item.
+- Import with the camera, which reads the values live, from PDF or photo, even a whole year at once, or by sharing the attachment from email and WhatsApp. The CU is imported from its PDF too.
+- Monthly net pay compared with the previous month on the same items, leaving out bonuses and one-off items that would skew the comparison. Leave, ROL hours, former holidays, severance pay (TFR) and pension fund.
 
 ### Checks
-- Every month: minimum pay, seniority increments, INPS contributions, income tax, overtime, leave and ROL.
-- Each line gets a result: OK, To verify or Anomaly. When official data is missing the check stays To verify and never gives a false OK.
-- Yearly totals compared with the CU item by item, a draft request for the payroll office, a PDF report and an export for the 730 tax return.
+- Every month: minimum pay, seniority increments, INPS contributions, income tax and deductions, overtime, leave and ROL, with the tables of 34 of the most common collective agreements.
+- Each line gets a result: OK, To verify or Anomaly. When official data is missing the check stays not verifiable and never gives a false OK.
+- Yearly totals compared with the CU item by item, alerts if the employer pays less than expected into the pension fund, a request for the payroll office, a PDF report and an export for the 730 tax return.
 
 ### Privacy
-- No account and no server holding your data: encrypted database on the phone, key protected by Android.
-- Mandatory PIN, optional fingerprint, lock after 2 minutes in the background, screenshots blocked.
-- Backup in a file encrypted with a password you choose. No ads and no third-party analytics.
+- No account, no developer server: AES-256 encrypted database on the phone, key protected by Android.
+- Optional PIN and fingerprint, automatic lock after 2 minutes in the background.
+- Backup encrypted with your own password, to a file or to Google Drive, where the app sees only the files it creates. No ads and no analytics.
 
 ### Frequently asked questions
-- **Which agreements does Payfolio check?** Today the CCNL Terziario, Distribuzione e Servizi (Confcommercio), with the 2023-2027 tables of the consolidated text of 3/2/2026. Other agreements will come with rule updates.
+- **Which agreements does Payfolio check?** Minimum pay tables are included for 34 of the most common collective agreements: retail, metalworking, tourism, restaurants and bars, construction, healthcare, public sector, printing and publishing and others. Where a year's tables are not complete yet, the check stays not verifiable.
 - **Do the checks replace a payroll consultant?** No. The results are indicative. The PDF report is meant to be taken to a consultant or a trade union.
-- **What if I forget the PIN?** It cannot be recovered, because the data is encrypted. That is why an encrypted backup from the Profile now and then is a good idea.
-- **Where is the data stored?** Only on the phone, in an encrypted database. The backup is an encrypted file that you keep.
+- **Which languages is it available in?** Italian, English, Spanish, French, German, Romanian, Arabic and Ukrainian.
+- **Where is the data stored?** Only on the phone, in an encrypted database. The backup is a file encrypted with a password you choose, kept as a file or on Google Drive.
 
 ## Turbofuel | Motorbike and car maintenance
 URL: https://mpstudios.eu/en/turbofuel/
@@ -941,30 +941,30 @@ Teléfono Host: prueba gratuita, después 59,99 € al año; Teléfonos Guest: g
 ## Payfolio | Nóminas y certificado fiscal
 URL: https://mpstudios.eu/es/payfolio/
 
-Payfolio es una app Android que archiva las nóminas y la Certificazione Unica (CU), el certificado fiscal anual, de quien trabaja por cuenta ajena en Italia. Lee los documentos, explica cada concepto con palabras sencillas y comprueba que los importes cuadren con el convenio colectivo y con la CU. Los datos se quedan en el teléfono, en una base de datos cifrada.
+Payfolio es una app Android que archiva las nóminas y la Certificazione Unica (CU), el certificado fiscal anual, de quien trabaja por cuenta ajena en Italia. Lee los documentos, explica cada concepto con palabras sencillas y comprueba que los importes cuadren con el convenio colectivo, con las normas fiscales y con la CU. Los datos se quedan en el teléfono, en una base de datos cifrada.
 
 Gratuita; Plus 2,99 € al mes o 24,99 € al año, con 14 días de prueba
 
 ### Archivo
-- Nóminas y CU en un solo lugar, por empleador y por año, con búsqueda por concepto, mes o importe.
-- Importación desde PDF, foto o compartiendo desde correo, WhatsApp y Drive. La app lee los formatos de Zucchetti, TeamSystem, ADP e Inaz y pide confirmar solo los valores dudosos.
-- Neto del mes, gráfico de los últimos 12 meses con pagas extra, vacaciones, horas ROL y TFR.
+- Nóminas y CU en un solo lugar, por empleador y por año, con búsqueda por concepto, mes o importe y un filtro que reúne todos los conceptos extraordinarios.
+- Importación con la cámara, que lee los valores en directo, desde PDF o foto, incluso un año entero a la vez, o compartiendo el adjunto desde el correo y WhatsApp. También la CU se importa desde el PDF.
+- Neto del mes comparado con el mes anterior con los mismos conceptos, sin primas ni conceptos extraordinarios que falsearían la comparación. Vacaciones, horas ROL, antiguos festivos, TFR y fondo de pensiones.
 
 ### Comprobaciones
-- Cada mes: salario mínimo, trienios, cotizaciones INPS, IRPEF, horas extra, vacaciones y ROL.
-- Cada fila tiene un resultado: OK, Por verificar o Anomalía. Si faltan datos oficiales la comprobación queda Por verificar y nunca da un falso OK.
-- Suma del año comparada con la CU concepto por concepto, borrador de solicitud a la oficina de nóminas, informe PDF y exportación para la declaración 730.
+- Cada mes: salario mínimo, trienios, cotizaciones INPS, IRPEF y deducciones, horas extra, vacaciones y ROL, con las tablas de 34 de los convenios colectivos más extendidos.
+- Cada fila tiene un resultado: OK, Por verificar o Anomalía. Si faltan datos oficiales la comprobación queda no verificable y nunca da un falso OK.
+- Suma del año comparada con la CU concepto por concepto, avisos si la empresa aporta al fondo de pensiones menos de lo previsto, solicitud a la oficina de nóminas, informe PDF y exportación para la declaración 730.
 
 ### Privacidad
-- Sin cuenta y sin servidores con tus datos: base de datos cifrada en el teléfono, clave protegida por Android.
-- PIN obligatorio, huella opcional, bloqueo tras 2 minutos en segundo plano, capturas de pantalla bloqueadas.
-- Copia de seguridad en un archivo cifrado con una contraseña elegida por ti. Sin publicidad y sin estadísticas de terceros.
+- Sin cuenta y sin servidores del desarrollador: base de datos cifrada AES-256 en el teléfono, clave protegida por Android.
+- PIN y huella opcionales, bloqueo automático tras 2 minutos en segundo plano.
+- Copia de seguridad cifrada con tu contraseña, en archivo o en Google Drive, donde la app solo ve los archivos que crea ella. Sin publicidad y sin estadísticas.
 
 ### Preguntas frecuentes
-- **¿Qué convenios comprueba Payfolio?** Hoy el CCNL Terziario, Distribuzione e Servizi (Confcommercio), con las tablas 2023-2027 del texto único del 3/2/2026. Los demás convenios llegarán con las actualizaciones de reglas.
+- **¿Qué convenios comprueba Payfolio?** Incluye las tablas de mínimos de 34 de los convenios colectivos más extendidos: comercio, metalurgia, turismo, hostelería, construcción, sanidad, sector público, artes gráficas y edición y otros. Cuando las tablas de un año aún no están completas, la comprobación queda no verificable.
 - **¿Las comprobaciones sustituyen a un asesor laboral?** No. Los resultados son orientativos. El informe PDF sirve precisamente para llevarlo al asesor o al sindicato.
-- **¿Qué pasa si olvido el PIN?** No se puede recuperar, porque los datos están cifrados. Por eso conviene hacer de vez en cuando una copia cifrada desde el Perfil.
-- **¿Dónde guarda los datos?** Solo en el teléfono, en una base de datos cifrada. La copia de seguridad es un archivo cifrado que guardas tú.
+- **¿En qué idiomas está disponible?** Italiano, inglés, español, francés, alemán, rumano, árabe y ucraniano.
+- **¿Dónde guarda los datos?** Solo en el teléfono, en una base de datos cifrada. La copia de seguridad es un archivo cifrado con una contraseña elegida por ti, en archivo o en Google Drive.
 
 ## Turbofuel | Mantenimiento de motos y coches
 URL: https://mpstudios.eu/es/turbofuel/
@@ -1349,30 +1349,30 @@ Téléphone Host : essai gratuit, puis 59,99 € par an; Téléphones Guest : gr
 ## Payfolio | Bulletins de paie et attestation fiscale
 URL: https://mpstudios.eu/fr/payfolio/
 
-Payfolio est une application Android qui archive les bulletins de paie et la Certificazione Unica (CU), l'attestation fiscale annuelle, des salariés en Italie. Elle lit les documents, explique chaque ligne simplement et vérifie que les montants correspondent à la convention collective et à la CU. Les données restent sur le téléphone, dans une base chiffrée.
+Payfolio est une application Android qui archive les bulletins de paie et la Certificazione Unica (CU), l'attestation fiscale annuelle, des salariés en Italie. Elle lit les documents, explique chaque ligne simplement et vérifie que les montants correspondent à la convention collective, aux règles fiscales et à la CU. Les données restent sur le téléphone, dans une base chiffrée.
 
 Gratuite ; Plus 2,99 € par mois ou 24,99 € par an, avec 14 jours d'essai
 
 ### Archive
-- Bulletins et CU au même endroit, classés par employeur et par année, avec recherche par ligne, mois ou montant.
-- Import depuis un PDF, une photo ou un partage depuis l'e-mail, WhatsApp et Drive. L'app lit les formats Zucchetti, TeamSystem, ADP et Inaz et ne demande de confirmer que les valeurs incertaines.
-- Net du mois, graphique des 12 derniers mois avec 13e et 14e mois, congés, heures ROL et TFR.
+- Bulletins et CU au même endroit, classés par employeur et par année, avec recherche par ligne, mois ou montant et un filtre qui réunit toutes les lignes exceptionnelles.
+- Import avec l'appareil photo, qui lit les valeurs en direct, depuis un PDF ou une photo, même une année entière d'un coup, ou en partageant la pièce jointe depuis l'e-mail et WhatsApp. La CU s'importe aussi depuis son PDF.
+- Net du mois comparé au mois précédent à lignes égales, sans les primes et lignes exceptionnelles qui fausseraient la comparaison. Congés, heures ROL, anciens jours fériés, TFR et fonds de pension.
 
 ### Contrôles
-- Chaque mois : salaire minimum, ancienneté, cotisations INPS, IRPEF, heures supplémentaires, congés et ROL.
-- Chaque ligne a un résultat : OK, À vérifier ou Anomalie. Si des données officielles manquent, le contrôle reste À vérifier et ne donne jamais un faux OK.
-- Total de l'année comparé à la CU ligne par ligne, brouillon de demande au service paie, rapport PDF et export pour la déclaration 730.
+- Chaque mois : salaire minimum, ancienneté, cotisations INPS, IRPEF et déductions, heures supplémentaires, congés et ROL, avec les grilles de 34 des conventions collectives les plus répandues.
+- Chaque ligne a un résultat : OK, À vérifier ou Anomalie. Si des données officielles manquent, le contrôle reste non vérifiable et ne donne jamais un faux OK.
+- Total de l'année comparé à la CU ligne par ligne, alertes si l'employeur verse au fonds de pension moins que prévu, demande au service paie, rapport PDF et export pour la déclaration 730.
 
 ### Confidentialité
-- Aucun compte et aucun serveur avec vos données : base chiffrée sur le téléphone, clé protégée par Android.
-- Code PIN obligatoire, empreinte facultative, verrouillage après 2 minutes en arrière-plan, captures d'écran bloquées.
-- Sauvegarde dans un fichier chiffré avec un mot de passe choisi par vous. Aucune publicité et aucune statistique tierce.
+- Aucun compte, aucun serveur du développeur : base chiffrée AES-256 sur le téléphone, clé protégée par Android.
+- Code PIN et empreinte facultatifs, verrouillage automatique après 2 minutes en arrière-plan.
+- Sauvegarde chiffrée avec votre mot de passe, dans un fichier ou sur Google Drive, où l'app ne voit que les fichiers qu'elle crée. Aucune publicité et aucune statistique.
 
 ### Questions fréquentes
-- **Quelles conventions Payfolio contrôle-t-elle ?** Aujourd'hui le CCNL Terziario, Distribuzione e Servizi (Confcommercio), avec les grilles 2023-2027 du texte unique du 3/2/2026. Les autres conventions arriveront avec les mises à jour des règles.
+- **Quelles conventions Payfolio contrôle-t-elle ?** Les grilles de minima sont incluses pour 34 des conventions collectives les plus répandues : commerce, métallurgie, tourisme, restauration, bâtiment, santé, fonction publique, imprimerie et édition et d'autres. Quand les grilles d'une année ne sont pas encore complètes, le contrôle reste non vérifiable.
 - **Les contrôles remplacent-ils un conseiller en paie ?** Non. Les résultats sont indicatifs. Le rapport PDF sert justement à le montrer au conseiller ou au syndicat.
-- **Que se passe-t-il si j'oublie le code PIN ?** Il ne peut pas être récupéré, car les données sont chiffrées. Il vaut donc mieux faire de temps en temps une sauvegarde chiffrée depuis le Profil.
-- **Où sont stockées les données ?** Uniquement sur le téléphone, dans une base chiffrée. La sauvegarde est un fichier chiffré que vous gardez.
+- **Dans quelles langues est-elle disponible ?** Italien, anglais, espagnol, français, allemand, roumain, arabe et ukrainien.
+- **Où sont stockées les données ?** Uniquement sur le téléphone, dans une base chiffrée. La sauvegarde est un fichier chiffré avec un mot de passe choisi par vous, gardé en fichier ou sur Google Drive.
 
 ## Turbofuel | Entretien des motos et voitures
 URL: https://mpstudios.eu/fr/turbofuel/
@@ -1757,30 +1757,30 @@ Host-Telefon: kostenloser Test, danach 59,99 € pro Jahr; Guest-Telefone: koste
 ## Payfolio | Gehaltsabrechnungen und Steuerbescheinigung
 URL: https://mpstudios.eu/de/payfolio/
 
-Payfolio ist eine Android-App, die Gehaltsabrechnungen und die Certificazione Unica (CU), die jährliche Steuerbescheinigung, von Angestellten in Italien archiviert. Sie liest die Dokumente, erklärt jede Position in einfachen Worten und prüft, ob die Beträge zum Tarifvertrag und zur CU passen. Die Daten bleiben auf dem Telefon, in einer verschlüsselten Datenbank.
+Payfolio ist eine Android-App, die Gehaltsabrechnungen und die Certificazione Unica (CU), die jährliche Steuerbescheinigung, von Angestellten in Italien archiviert. Sie liest die Dokumente, erklärt jede Position in einfachen Worten und prüft, ob die Beträge zum Tarifvertrag, zu den Steuerregeln und zur CU passen. Die Daten bleiben auf dem Telefon, in einer verschlüsselten Datenbank.
 
 Kostenlos; Plus 2,99 € im Monat oder 24,99 € im Jahr, mit 14 Tagen Testzeit
 
 ### Archiv
-- Abrechnungen und CU an einem Ort, nach Arbeitgeber und Jahr geordnet, mit Suche nach Position, Monat oder Betrag.
-- Import aus PDF, Foto oder Teilen aus E-Mail, WhatsApp und Drive. Die App liest die Formate von Zucchetti, TeamSystem, ADP und Inaz und fragt nur bei unsicheren Werten nach.
-- Netto des Monats, Diagramm der letzten 12 Monate mit 13. und 14. Gehalt, Urlaub, ROL-Stunden und Abfindungsrückstellung (TFR).
+- Abrechnungen und CU an einem Ort, nach Arbeitgeber und Jahr geordnet, mit Suche nach Position, Monat oder Betrag und einem Filter, der alle Einmalzahlungen sammelt.
+- Import mit der Kamera, die die Werte live liest, aus PDF oder Foto, auch ein ganzes Jahr auf einmal, oder durch Teilen des Anhangs aus E-Mail und WhatsApp. Auch die CU wird aus ihrem PDF importiert.
+- Netto des Monats im Vergleich zum Vormonat bei gleichen Positionen, ohne Prämien und Einmalzahlungen, die den Vergleich verzerren würden. Urlaub, ROL-Stunden, ehemalige Feiertage, TFR und Pensionsfonds.
 
 ### Prüfungen
-- Jeden Monat: Mindestlohn, Dienstalterszulagen, INPS-Beiträge, Einkommensteuer, Überstunden, Urlaub und ROL.
-- Jede Zeile hat ein Ergebnis: OK, Zu prüfen oder Auffällig. Fehlen offizielle Daten, bleibt die Prüfung auf Zu prüfen und meldet nie ein falsches OK.
-- Jahressumme mit der CU Position für Position verglichen, Entwurf einer Anfrage an die Lohnbuchhaltung, PDF-Bericht und Export für die Steuererklärung 730.
+- Jeden Monat: Mindestlohn, Dienstalterszulagen, INPS-Beiträge, Einkommensteuer und Abzüge, Überstunden, Urlaub und ROL, mit den Tabellen von 34 der verbreitetsten Tarifverträge.
+- Jede Zeile hat ein Ergebnis: OK, Zu prüfen oder Auffällig. Fehlen offizielle Daten, bleibt die Prüfung nicht prüfbar und meldet nie ein falsches OK.
+- Jahressumme mit der CU Position für Position verglichen, Hinweise, wenn der Arbeitgeber weniger als vorgesehen in den Pensionsfonds einzahlt, Anfrage an die Lohnbuchhaltung, PDF-Bericht und Export für die Steuererklärung 730.
 
 ### Datenschutz
-- Kein Konto und kein Server mit Ihren Daten: verschlüsselte Datenbank auf dem Telefon, Schlüssel durch Android geschützt.
-- PIN Pflicht, Fingerabdruck optional, Sperre nach 2 Minuten im Hintergrund, Screenshots blockiert.
-- Backup in einer Datei, verschlüsselt mit einem Passwort Ihrer Wahl. Keine Werbung und keine Statistik von Dritten.
+- Kein Konto, kein Server des Entwicklers: mit AES-256 verschlüsselte Datenbank auf dem Telefon, Schlüssel durch Android geschützt.
+- PIN und Fingerabdruck optional, automatische Sperre nach 2 Minuten im Hintergrund.
+- Backup mit Ihrem eigenen Passwort verschlüsselt, als Datei oder in Google Drive, wo die App nur die Dateien sieht, die sie selbst anlegt. Keine Werbung und keine Statistik.
 
 ### Häufige Fragen
-- **Welche Tarifverträge prüft Payfolio?** Derzeit den CCNL Terziario, Distribuzione e Servizi (Confcommercio) mit den Tabellen 2023-2027 des Einheitstextes vom 3.2.2026. Weitere Verträge folgen mit den Regel-Updates.
+- **Welche Tarifverträge prüft Payfolio?** Die Mindestlohntabellen sind für 34 der verbreitetsten Tarifverträge enthalten: Handel, Metall, Tourismus, Gastgewerbe, Bau, Gesundheitswesen, öffentlicher Dienst, Druck und Verlag und weitere. Sind die Tabellen eines Jahres noch nicht vollständig, bleibt die Prüfung nicht prüfbar.
 - **Ersetzen die Prüfungen einen Lohnberater?** Nein. Die Ergebnisse sind Richtwerte. Der PDF-Bericht ist gerade dafür gedacht, ihn einem Berater oder der Gewerkschaft zu zeigen.
-- **Was passiert, wenn ich die PIN vergesse?** Sie lässt sich nicht wiederherstellen, weil die Daten verschlüsselt sind. Deshalb lohnt sich ab und zu ein verschlüsseltes Backup im Profil.
-- **Wo werden die Daten gespeichert?** Nur auf dem Telefon, in einer verschlüsselten Datenbank. Das Backup ist eine verschlüsselte Datei, die Sie selbst aufbewahren.
+- **In welchen Sprachen ist die App verfügbar?** Italienisch, Englisch, Spanisch, Französisch, Deutsch, Rumänisch, Arabisch und Ukrainisch.
+- **Wo werden die Daten gespeichert?** Nur auf dem Telefon, in einer verschlüsselten Datenbank. Das Backup ist eine mit einem Passwort Ihrer Wahl verschlüsselte Datei, als Datei oder in Google Drive.
 
 ## Turbofuel | Wartung von Motorrad und Auto
 URL: https://mpstudios.eu/de/turbofuel/

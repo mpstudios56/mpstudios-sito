@@ -6,7 +6,7 @@
 - [Cifra e Cifra+](https://mpstudios.eu/cifra/): Cifra è un'app Android per le finanze personali: conti, movimenti, budget e report restano sul telefono. Non chiede account, non mostra pubblicità e non usa server dello sviluppatore. Prezzo: Cifra gratuita; Cifra+ 5,99 €, pagamento unico. Stato: Su Google Play. Ultima versione: 2.5.2 (17/12/2026).
 - [EMIA](https://mpstudios.eu/emia/): EMIA è un'app Android che tiene in ordine referti, analisi, terapie, vaccini, gravidanza, scadenze e appuntamenti di tutta la famiglia, amici a 4 zampe compresi. I dati restano sul telefono. Prezzo: Prova gratuita di 60 giorni; da 14,99 € l'anno o 29,99 € una tantum. Stato: Su Google Play. Ultima versione: 1.4.0 (20/11/2026).
 - [Batonkey](https://mpstudios.eu/batonkey/): Batonkey è un'app Android che legge le notifiche del telefono e ne inoltra il contenuto alle persone che scegli tu, secondo regole decise da te: via email e SMS in automatico, anche a schermo spento, oppure via WhatsApp o Telegram. Prezzo: Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti. Stato: Su Google Play. Ultima versione: 1.2.2 (03/12/2026).
-- [Payfolio](https://mpstudios.eu/payfolio/): Payfolio è un'app Android che archivia le buste paga e la Certificazione Unica (CU) di chi lavora come dipendente in Italia. Legge i documenti, spiega le voci in parole semplici e controlla che gli importi tornino con il contratto collettivo e con la CU. I dati restano sul telefono, in un database cifrato. Prezzo: Gratuita; Plus 2,99 € al mese o 24,99 € l'anno, con 14 giorni di prova. Stato: In sviluppo.
+- [Payfolio](https://mpstudios.eu/payfolio/): Payfolio è un'app Android che archivia le buste paga e la Certificazione Unica (CU) di chi lavora come dipendente in Italia. Legge i documenti, spiega le voci in parole semplici e controlla che gli importi tornino con il contratto collettivo, con le regole fiscali e con la CU. I dati restano sul telefono, in un database cifrato. Prezzo: Gratuita; Plus 2,99 € al mese o 24,99 € l'anno, con 14 giorni di prova. Stato: In sviluppo.
 - [Turbofuel](https://mpstudios.eu/turbofuel/): Turbofuel è un'app Android per la manutenzione di moto, scooter, auto e furgoni: mostra cosa è a posto, cosa è vicino e cosa è scaduto, con storico degli interventi, scadenze e documenti del mezzo. Prezzo: Moto e scooter gratuiti; auto e furgoni nella versione PRO. Stato: In sviluppo.
 - [Benarri](https://mpstudios.eu/benarri/): Benarri è una guida digitale per gli ospiti di una casa vacanza: Wi-Fi, chiavi, regole, parcheggio, contatti, bus ed emergenze in cinque lingue. Sostituisce il raccoglitore cartaceo e i lunghi messaggi su WhatsApp. Prezzo: Benarri per gli ospiti: gratuita; Benarri Host: a pagamento. Stato: In sviluppo.
 
@@ -68,10 +68,10 @@
 - **Le notifiche passano da un server?** No. Batonkey legge le notifiche solo sul telefono e non ha account né server dello sviluppatore.
 
 ## Domande frequenti: Payfolio
-- **Quali contratti controlla Payfolio?** Oggi il CCNL Terziario, Distribuzione e Servizi (Confcommercio), con le tabelle 2023-2027 del Testo Unico del 3/2/2026. Gli altri contratti arriveranno con gli aggiornamenti delle regole.
+- **Quali contratti controlla Payfolio?** Le tabelle dei minimi sono incluse per 34 contratti collettivi tra i più diffusi: commercio, metalmeccanici, turismo, pubblici esercizi, edilizia, sanità, pubblico impiego, grafica ed editoria e altri. Dove le tabelle di un anno non sono ancora complete il controllo resta non verificabile.
 - **I controlli sostituiscono il consulente del lavoro?** No. Gli esiti sono indicativi. Il report PDF serve proprio da portare al consulente o al sindacato.
-- **Cosa succede se dimentico il PIN?** Non si può recuperare, perché i dati sono cifrati. Per questo conviene fare ogni tanto un backup cifrato dal Profilo.
-- **Dove salva i dati?** Solo sul telefono, in un database cifrato. Il backup è un file cifrato che tieni tu.
+- **In quali lingue è disponibile?** Italiano, inglese, spagnolo, francese, tedesco, rumeno, arabo e ucraino.
+- **Dove salva i dati?** Solo sul telefono, in un database cifrato. Il backup è un file cifrato con una password scelta da te, da tenere su file o su Google Drive.
 
 ## Domande frequenti: Turbofuel
 - **Per quali mezzi funziona Turbofuel?** Moto, scooter, auto e furgoni. Moto e scooter sono gratuiti; auto e furgoni sono nella versione PRO.
