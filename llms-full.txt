@@ -44,6 +44,8 @@ Cifra gratuita; Cifra+ 5,99 €, pagamento unico
 - 2.5.1 (25/11/2026): Filtri: applicare o togliere un filtro nei Movimenti è immediato anche con molti movimenti; prima poteva richiedere diversi secondi e bloccare l'app.
 - 2.5.0 (19/11/2026): Prima versione di Cifra+ in produzione su Google Play. Movimenti: quando si apre o si chiude un anno, la rotellina di caricamento non resta più a lungo sullo schermo.
 - 2.4.9 (12/11/2026): Movimenti: chiudere un anno nell'elenco è immediato anche con molti anni di movimenti; prima l'app poteva bloccarsi.
+- 2.4.8: Icona: il portafoglio è più grande e leggibile. Con il tema chiaro il tastierino del PIN e la barra di stato restano leggibili sulla schermata di blocco.
+- 2.4.7: Riepilogo rinnovato: patrimonio, entrate, uscite e risparmio del periodo, spese per categoria in un anello. Nuova icona e movimenti dell'anno in corso divisi per mese.
 - 2.4.5 (23/10/2026): Backup: le copie sono elencate nella pagina del backup e si ripristinano o cancellano con un tocco; il backup completo contiene anche le foto. Un backup di Cifra+ si ripristina anche su Cifra, con l'elenco delle parti escluse. Movimenti collegati: opzione per mantenere l'importo di ogni modello. Pianificatore: ordine dai più recenti o dai più vecchi. Ricerca: progetti, beneficiari e luoghi più usati compaiono per primi.
 - 2.4.4 (20/10/2026): Tema chiaro: in Preferenze › Aspetto › Tema si sceglie scuro, chiaro o come il telefono. Operazioni su più movimenti: si parte senza movimenti spuntati. Correzioni di leggibilità.
 - 2.4.3 (18/10/2026): Avvio guidato: al primo avvio Cifra imposta con te i conti e, se vuoi, il risparmio del 10% delle entrate con un trasferimento mensile. Movimenti mostrati allo stesso modo in tutte le liste, con l'icona della categoria. Schermate di importazione ed esportazione rinnovate; tema chiaro più curato.
@@ -112,15 +114,33 @@ Telefono Host: prova gratuita, poi 59,99 € l'anno; Telefoni Guest: gratuiti
 - Blocco con PIN o impronta e backup delle regole.
 - Nessun account e nessun server dello sviluppatore: la password dell'email e il PIN restano sul telefono.
 
+### Azioni per il team
+- Una regola può anche scrivere in un canale di Microsoft Teams, Slack o Google Chat (webhook), con il tasto Prova per verificare il collegamento.
+- Registro Excel: ogni inoltro aggiunge una riga, da aprire con Excel o Fogli Google.
+- Configura app Guest: mittenti prenotabili scelti con le spunte e colleghi presi dalla rubrica.
+
 ### Domande frequenti
 - **A cosa serve Batonkey?** A girare in automatico il contenuto di una notifica alla persona che ne ha bisogno, quando la notifica arriva su un telefono usato da più persone: un ufficio, un negozio, una famiglia.
 - **Quanto costa?** Il telefono Host ha una prova gratuita, poi costa 59,99 € l'anno. I telefoni Guest dei colleghi sono sempre gratuiti.
-- **Su quali canali inoltra?** Email e SMS in automatico, anche a schermo spento; inoltre WhatsApp e Telegram.
+- **Su quali canali inoltra?** Email e SMS in automatico, anche a schermo spento; WhatsApp e Telegram; canali di Microsoft Teams, Slack e Google Chat; righe in un registro Excel.
 - **Posso limitare l'inoltro agli orari di lavoro?** Sì, con il calendario settimanale delle regole.
 - **Le notifiche passano da un server?** No. Batonkey legge le notifiche solo sul telefono e non ha account né server dello sviluppatore.
 
 ### Storico delle versioni
-- 1.2.2 (03/12/2026): Prima versione pubblica su Google Play. Prima di chiedere il permesso di inviare SMS, l'app spiega come lo usa: inoltro automatico ai numeri delle regole e richieste di prenotazione al telefono Host, con i possibili costi. Testo dei messaggi di prenotazione più chiaro.
+- 1.2.4 (dicembre 2026): Nuove azioni automatiche nelle regole: messaggio in un canale di Microsoft Teams, Slack o Google Chat (webhook) e riga nel registro Excel. Tasto Prova per verificare subito il collegamento a Teams, Slack o Google Chat. Nuova schermata Registro Excel: righe salvate, apertura con Excel o Fogli Google, condivisione del file.
+- 1.2.3 (dicembre 2026): «Colleghi del team» diventa «Configura app Guest»: i mittenti prenotabili si scelgono con le spunte. Nome, numero ed email del collega si prendono dalla rubrica. Sul telefono Guest: «Rifai il collegamento» per inquadrare un nuovo QR.
+- 1.2.2 (03/12/2026): Prima di chiedere il permesso di inviare SMS, l'app spiega come lo usa e quali costi possono esserci. Testi della prenotazione più chiari.
+- 1.2.1 (novembre 2026): Le regole inoltrano qualsiasi notifica: avvisi, consegne, allarmi.
+- 1.2.0 (novembre 2026): Telefoni Guest: ogni collega installa Batonkey gratis e si collega con un QR personale. Prenotazione: il collega tocca il mittente, anche dal widget, e per qualche minuto il messaggio successivo di quel mittente arriva solo a lui. Statistiche per collega.
+- 1.1.3 (ottobre 2026): Gli SMS partono in automatico, come le email. Al primo avvio un avviso ricorda che gli SMS possono avere un costo.
+- 1.1.0 (ottobre 2026): Tasto centrale Messaggi inviati, con orario, mittente, testo e destinatario di ogni messaggio. Nuova scheda Gestione e Primi passi guidati fino alla prima regola. Il calendario settimanale accetta orari oltre la mezzanotte.
+- 1.0.9 (ottobre 2026): Backup anche su Google Drive, se lo attivi: l'app vede solo la propria cartella. Nuova schermata Backup e ripristino.
+- 1.0.8 (ottobre 2026): Condizioni di utilizzo e Informativa privacy consultabili dall'app. L'app richiede Android 7 o successivo.
+- 1.0.7 (ottobre 2026): Più regole per la stessa notifica, in ordine di priorità. Mittenti verificati e sezione In attesa per i mittenti simili ma non identici. Backup automatico una volta al giorno.
+- 1.0.6 (settembre 2026): Batonkey parla anche inglese, spagnolo, francese e tedesco, seguendo la lingua del telefono.
+- 1.0.5 (settembre 2026): Gruppi di destinatari da assegnare alle regole. Avviso se la ricezione delle notifiche si interrompe.
+- 1.0.4 (settembre 2026): Ripristino di regole e impostazioni da un backup. Scelta di quanto tenere le notifiche in arrivo.
+- 1.0.0 (settembre 2026): Prima versione: lettura delle notifiche, inoltro automatico via email, SMS, WhatsApp e Telegram con un tocco, regole con più destinatari, calendario settimanale, statistiche, blocco con PIN o impronta.
 
 ## Payfolio | Buste paga e CU
 URL: https://mpstudios.eu/payfolio/
@@ -144,18 +164,31 @@ Gratuita; Plus 2,99 € al mese o 24,99 € l'anno, con 14 giorni di prova
 - PIN e impronta facoltativi, chiusura automatica dopo 2 minuti in background.
 - Backup cifrato con una tua password, su file o su Google Drive, dove l'app vede solo i file che crea lei. Nessuna pubblicità e nessuna statistica.
 
+### Pubblico impiego
+- Lettura del cedolino NoiPA (Stato, scuola e altri enti), con tredicesima, arretrati e addizionali.
+- Controlli su stipendio tabellare, cassa pensione, fondo credito, TFR e IRPEF.
+- Stipendi per grado di Polizia di Stato, Penitenziaria, Carabinieri, Guardia di Finanza, Esercito, Marina e Aeronautica fino al 2027, esclusi i dirigenti.
+
 ### Domande frequenti
 - **Quali contratti controlla Payfolio?** Le tabelle dei minimi sono incluse per 34 contratti collettivi tra i più diffusi: commercio, metalmeccanici, turismo, pubblici esercizi, edilizia, sanità, pubblico impiego, grafica ed editoria e altri. Dove le tabelle di un anno non sono ancora complete il controllo resta non verificabile.
 - **I controlli sostituiscono il consulente del lavoro?** No. Gli esiti sono indicativi. Il report PDF serve proprio da portare al consulente o al sindacato.
 - **In quali lingue è disponibile?** Italiano, inglese, spagnolo, francese, tedesco, rumeno, arabo e ucraino.
 - **Dove salva i dati?** Solo sul telefono, in un database cifrato. Il backup è un file cifrato con una password scelta da te, da tenere su file o su Google Drive.
 
+### Storico delle versioni
+- 0.6.0 (23/12/2026): Pubblico impiego: lettura del cedolino NoiPA (Stato, scuola e altri enti) e controlli su stipendio tabellare, cassa pensione, fondo credito, TFR e IRPEF. Stipendi per grado di forze di polizia e forze armate fino al 2027, esclusi i dirigenti. Cambio di lavoro: le voci del nuovo datore non risultano più tutte una tantum.
+- 0.5.0 – 0.5.6 (23/12/2026): Guida iniziale in quattro passaggi e testi rivisti in tutta l'app. Home con il riepilogo dell'anno: netto incassato, tasse e contributi, controlli superati. Filtro «Una tantum» nell'archivio e backup su Google Drive con il nuovo sistema di autorizzazione di Google.
+- 0.4.0 – 0.4.4 (19/12/2026): Nuova schermata del tasto +: fotocamera, PDF o foto, email o WhatsApp. Schede riordinate: Home, Buste, Anno e Lavoro. Barra «dove va il lordo» con netto, INPS, tasse, fondo pensione e altre trattenute.
+- 0.3.0 – 0.3.9 (19/12/2026): App tradotta in inglese, spagnolo, francese, tedesco, rumeno, arabo e ucraino. Confronto con il mese prima a parità di voci, controllo IRPEF e detrazioni, controllo INPS più preciso. Sezione TFR e fondo pensione, con avviso se l'azienda versa meno del previsto.
+- 0.2.0 – 0.2.4 (18/12/2026): 34 contratti collettivi con le paghe minime; contratto e livello riconosciuti dalla busta. Scheda Anno con netto, contributi, tasse e TFR mese per mese e confronto con la CU. Lettura automatica del PDF della CU e backup cifrati su telefono e Google Drive.
+- 0.1.0 (15/12/2026): Prima versione: archivio cifrato di buste paga e CU senza account, import da PDF, foto o condivisione, controlli su minimi e scatti, confronto con la CU ed export per il 730.
+
 ## Turbofuel | Manutenzione di moto e auto
 URL: https://mpstudios.eu/turbofuel/
 
 Turbofuel è un'app Android per la manutenzione di moto, scooter, auto e furgoni: mostra cosa è a posto, cosa è vicino e cosa è scaduto, con storico degli interventi, scadenze e documenti del mezzo.
 
-Moto e scooter gratuiti; auto e furgoni nella versione PRO
+Primo mezzo gratuito e completo; Turbofuel PRO con pagamento unico
 
 ### Cruscotto e mezzi
 - Contachilometri, prossimo tagliando e stato di ogni componente: olio, catena, gomme, freni, filtri.
@@ -173,17 +206,26 @@ Moto e scooter gratuiti; auto e furgoni nella versione PRO
 - Libretto PDF dello storico da consegnare a chi compra il mezzo; esportazione CSV.
 
 ### Domande frequenti
-- **Per quali mezzi funziona Turbofuel?** Moto, scooter, auto e furgoni. Moto e scooter sono gratuiti; auto e furgoni sono nella versione PRO.
+- **Per quali mezzi funziona Turbofuel?** Moto, scooter, auto, furgoni e mezzi elettrici. Il primo mezzo è gratuito e completo; Turbofuel PRO, con pagamento unico, sblocca mezzi illimitati, diario pista, libretto PDF e condivisione.
 - **Come registra i chilometri?** Con la fotocamera: si inquadra il contachilometri e si conferma il numero. Funziona senza internet.
 - **Mi ricorda bollo, assicurazione e revisione?** Sì. Le scadenze entrano nel calendario del telefono con avvisi a 30, 10, 3 e 1 giorno.
 - **Dove salva i dati?** Sul telefono, con backup sul telefono e sul Google Drive dell'utente.
+
+### Storico delle versioni
+- 0.5.2 (23/12/2026): Consumo in km/l nel cruscotto, calcolato dai rifornimenti. Foto del mezzo nella sua scheda e filtro dei soli rifornimenti nelle spese. Controlli dedicati agli scooter e ai mezzi elettrici.
+- 0.5.1 (09/12/2026): Turbofuel PRO con pagamento unico: il primo mezzo resta completo e gratis. Senza PRO i mezzi oltre il primo restano visibili in sola lettura; nessun dato viene cancellato.
+- 0.5.0 (20/11/2026): Schermata Gomme, documenti del mezzo e lettura del libretto dalla foto. Condivisione dei mezzi tramite una cartella Drive o Dropbox, senza account né server. Widget Rifornimento e Km, import da Fuelio e Drivvo, mezzi in ricovero e assicurazione sospesa.
+- 0.4.0 (20/11/2026): Archivio officine con mappa, Naviga e Chiama. Tag NFC del mezzo: TurboScan, che apre l'app anche ad app chiusa. Notifiche per componenti in scadenza, bollo, assicurazione e revisione.
+- 0.3.0 (20/11/2026): Scadenze nel calendario del telefono con promemoria a 30, 10, 3 e 1 giorno. Spese e consumi, diario pista, libretto PDF ed esportazione CSV gratuita.
+- 0.2.0 (20/11/2026): Più garage, targa del mezzo, lettura dei km con la fotocamera e backup su telefono e Google Drive.
+- 0.1.0 (18/11/2026): Prima versione: cruscotto con lo stato dei componenti, interventi e storico.
 
 ## Benarri | Guida digitale della casa vacanza
 URL: https://mpstudios.eu/benarri/
 
 Benarri è una guida digitale per gli ospiti di una casa vacanza: Wi-Fi, chiavi, regole, parcheggio, contatti, bus ed emergenze in cinque lingue. Sostituisce il raccoglitore cartaceo e i lunghi messaggi su WhatsApp.
 
-Benarri per gli ospiti: gratuita; Benarri Host: a pagamento
+Benarri per gli ospiti: gratuita; Benarri Host: gratuita per un appartamento, licenze Pro e Unlimited con pagamento unico
 
 ### Benarri Host, per chi affitta
 - Una guida per ogni appartamento, con logo e colori propri.
@@ -200,11 +242,24 @@ Benarri per gli ospiti: gratuita; Benarri Host: a pagamento
 - Nel Google Drive dell'host, in una cartella dedicata. Nessun server dello sviluppatore.
 - Gli ospiti non creano account e non si registrano.
 
+### Co-gestione
+- Con la licenza Unlimited un co-host vede guida, soggiorni e ospiti degli appartamenti che scegli di condividere.
+- Le sue modifiche diventano proposte: le approvi o le rifiuti.
+- Accesso con link o QR, dati condivisi cifrati, revocabile in ogni momento.
+
 ### Domande frequenti
 - **Gli ospiti devono installare un'app?** No. La guida si apre anche nel browser dal link condiviso; con l'app Benarri si legge anche senza rete.
 - **In quali lingue è la guida?** Italiano, inglese, tedesco, francese e spagnolo. La traduzione avviene sul telefono dell'host ed è gratuita.
 - **Dove sono salvati i dati?** Nel Google Drive dell'host, in una cartella Benarri. Non ci sono server dello sviluppatore.
 - **Funziona con Airbnb e Booking?** Benarri Host legge in sola lettura il calendario delle prenotazioni (iCal) per creare i soggiorni con le date giuste.
+
+### Storico delle versioni
+- Benarri 0.9.1 (22/12/2026): Su tablet e telefoni pieghevoli la guida resta centrata e leggibile.
+- Benarri Host 0.12.0 (18/12/2026): Co-gestione con licenza Unlimited: un co-host vede guida, soggiorni e ospiti degli appartamenti condivisi. Le modifiche del co-host diventano proposte da approvare o rifiutare. Accesso del co-host con link o QR, dati condivisi cifrati e revocabili.
+- Benarri Host 0.11.0 e Benarri 0.9.0 (09/12/2026): Benarri Host gratuita per un appartamento; licenze Pro (fino a 3) e Unlimited con pagamento unico su Google Play. Con Pro e Unlimited le guide non mostrano «Realizzato con Benarri». Se la licenza scende, nessun appartamento viene cancellato.
+- Benarri Host 0.10.0 e Benarri 0.8.0 (12/11/2026): La guida si apre anche nel browser, per gli ospiti senza l'app; dalla pagina web «Apri nell'app» porta alla stessa guida.
+- Benarri Host 0.9.1 (08/11/2026): Eliminando un appartamento, guida, foto e soggiorni vanno nel cestino di Google Drive, recuperabili per 30 giorni.
+- Benarri Host 0.5.0 – 0.9.0 e Benarri 0.5.0 – 0.7.1 (07/11/2026): Calendario prenotazioni iCal (Airbnb, Booking) e soggiorni con link e QR per ogni ospite. Notifiche all'ospite con registro di lettura, conferma delle regole della casa, sezione Altri servizi. Orari dei bus dai dati aperti, mappa di negozi e servizi, backup su telefono e Google Drive.
 
 ## App per le spese personali senza account e senza server: cosa controllare prima di sceglierla
 URL: https://mpstudios.eu/guide/app-spese-senza-account/
@@ -452,6 +507,8 @@ Cifra free; Cifra+ €5.99, one-time purchase
 - 2.5.1 (25 November 2026): Filters: applying or clearing a filter in Transactions is instant even with many entries; before, it could take several seconds and freeze the app.
 - 2.5.0 (19 November 2026): First production release of Cifra+ on Google Play. Transactions: when a year is opened or folded, the loading wheel no longer stays on screen for long.
 - 2.4.9 (12 November 2026): Transactions: folding a year in the list is instant even with many years of entries; before, the app could freeze.
+- 2.4.8: Icon: the wallet is larger and easier to read. With the light theme the PIN pad and status bar stay readable on the lock screen.
+- 2.4.7: Redesigned summary: net worth, income, expenses and savings for the period, spending by category in a ring chart. New icon and current-year transactions grouped by month.
 - 2.4.5 (23 October 2026): Backup: copies are listed on the backup page and restored or deleted with a tap; the full backup now includes photos. A Cifra+ backup can be restored on Cifra, with a list of the parts left out. Linked transactions: option to keep each template's amount. Planner: sort from newest or oldest. Search: the most used projects, payees and places appear first.
 - 2.4.4 (20 October 2026): Light theme: in Preferences › Appearance › Theme choose dark, light or as the phone. Multi-transaction operations: nothing is ticked at the start. Readability fixes.
 - 2.4.3 (18 October 2026): Guided start: on first launch Cifra sets up your accounts with you and, if you wish, saving 10% of income with a monthly transfer. Transactions shown the same way in every list, with the category icon. Redesigned import and export screens; a more polished light theme.
@@ -520,15 +577,33 @@ Host phone: free trial, then €59.99 a year; Guest phones: free
 - PIN or fingerprint lock and backup of your rules.
 - No account and no developer servers: your email password and PIN stay on the phone.
 
+### Team actions
+- A rule can also post to a Microsoft Teams, Slack or Google Chat channel (webhook), with a Test button to check the connection.
+- Excel log: each forward adds a row, to open with Excel or Google Sheets.
+- Set up Guest app: bookable senders chosen with checkboxes and colleagues taken from contacts.
+
 ### Frequently asked questions
 - **What is Batonkey for?** It forwards the content of a notification to the person who needs it, automatically, when the notification lands on a phone used by several people: an office, a shop, a family.
 - **How much does it cost?** The Host phone has a free trial, then costs €59.99 a year. Colleagues' Guest phones are always free.
-- **Which channels does it use?** Email and SMS automatically, even with the screen off; WhatsApp and Telegram too.
+- **Which channels does it use?** Email and SMS automatically, even with the screen off; WhatsApp and Telegram; Microsoft Teams, Slack and Google Chat channels; rows in an Excel log.
 - **Can I limit forwarding to working hours?** Yes, with the rules' weekly schedule.
 - **Do notifications go through a server?** No. Batonkey reads notifications only on the phone and has no accounts or developer servers.
 
 ### Version history
-- 1.2.2 (3 December 2026): First public release on Google Play. Before asking for permission to send SMS, the app explains how it uses it: automatic forwarding to the numbers in your rules and booking requests to the Host phone, with possible costs. Clearer booking message text.
+- 1.2.4 (December 2026): New automatic actions in rules: a message in a Microsoft Teams, Slack or Google Chat channel (webhook) and a row in the Excel log. Test button to check the Teams, Slack or Google Chat connection at once. New Excel log screen: saved rows, open with Excel or Google Sheets, share the file.
+- 1.2.3 (December 2026): «Team colleagues» becomes «Set up Guest app»: bookable senders are chosen with checkboxes. The colleague's name, number and email can be taken from contacts. On the Guest phone: «Link again» to scan a new QR code.
+- 1.2.2 (3 December 2026): Before asking for the SMS permission, the app explains how it uses it and what costs may apply. Clearer booking texts.
+- 1.2.1 (November 2026): Rules forward any notification: alerts, deliveries, alarms.
+- 1.2.0 (November 2026): Guest phones: each colleague installs Batonkey for free and links with a personal QR code. Booking: the colleague taps the sender, also from the widget, and for a few minutes the next message from that sender goes only to them. Statistics per colleague.
+- 1.1.3 (October 2026): SMS messages are sent automatically, like emails. On first launch a notice reminds you that SMS may have a cost.
+- 1.1.0 (October 2026): Central Sent messages button, with time, sender, text and recipient of each message. New Management tab and guided first steps up to the first rule. The weekly schedule accepts times past midnight.
+- 1.0.9 (October 2026): Backup to Google Drive too, if you turn it on: the app sees only its own folder. New Backup and restore screen.
+- 1.0.8 (October 2026): Terms of use and privacy policy available inside the app. The app requires Android 7 or later.
+- 1.0.7 (October 2026): Several rules for the same notification, in priority order. Verified senders and a Pending section for similar but not identical senders. Automatic backup once a day.
+- 1.0.6 (September 2026): Batonkey also speaks English, Spanish, French and German, following the phone's language.
+- 1.0.5 (September 2026): Recipient groups to assign to rules. Alert if notification reading stops.
+- 1.0.4 (September 2026): Restore rules and settings from a backup. Choose how long to keep incoming notifications.
+- 1.0.0 (September 2026): First version: notification reading, automatic email forwarding, SMS, WhatsApp and Telegram with one tap, rules with several recipients, weekly schedule, statistics, PIN or fingerprint lock.
 
 ## Payfolio | Payslips and tax certificate
 URL: https://mpstudios.eu/en/payfolio/
@@ -552,18 +627,31 @@ Free; Plus €2.99 a month or €24.99 a year, with a 14-day trial
 - Optional PIN and fingerprint, automatic lock after 2 minutes in the background.
 - Backup encrypted with your own password, to a file or to Google Drive, where the app sees only the files it creates. No ads and no analytics.
 
+### Public sector
+- Reading of NoiPA payslips (State, schools and other bodies), with thirteenth-month pay, arrears and local surtaxes.
+- Checks on base salary, pension fund, credit fund, TFR and income tax.
+- Pay by rank for State Police, Prison Police, Carabinieri, Guardia di Finanza, Army, Navy and Air Force up to 2027, excluding executives.
+
 ### Frequently asked questions
 - **Which agreements does Payfolio check?** Minimum pay tables are included for 34 of the most common collective agreements: retail, metalworking, tourism, restaurants and bars, construction, healthcare, public sector, printing and publishing and others. Where a year's tables are not complete yet, the check stays not verifiable.
 - **Do the checks replace a payroll consultant?** No. The results are indicative. The PDF report is meant to be taken to a consultant or a trade union.
 - **Which languages is it available in?** Italian, English, Spanish, French, German, Romanian, Arabic and Ukrainian.
 - **Where is the data stored?** Only on the phone, in an encrypted database. The backup is a file encrypted with a password you choose, kept as a file or on Google Drive.
 
+### Version history
+- 0.6.0 (23 December 2026): Public sector: reading of NoiPA payslips (State, schools and other bodies) and checks on base salary, pension fund, credit fund, TFR and income tax. Pay by rank for police and armed forces up to 2027, excluding executives. Job change: items from the new employer are no longer all marked as one-off.
+- 0.5.0 – 0.5.6 (23 December 2026): Four-step onboarding guide and revised texts throughout the app. Home with the year summary: net pay received, taxes and contributions, checks passed. «One-off» filter in the archive and Google Drive backup with Google's new authorisation system.
+- 0.4.0 – 0.4.4 (19 December 2026): New + button screen: camera, PDF or photo, email or WhatsApp. Tabs reorganised: Home, Payslips, Year and Work. «Where gross pay goes» bar with net, INPS, taxes, pension fund and other deductions.
+- 0.3.0 – 0.3.9 (19 December 2026): App translated into English, Spanish, French, German, Romanian, Arabic and Ukrainian. Comparison with the previous month on the same items, income tax and deductions check, more precise INPS check. TFR and pension fund section, with an alert if the employer pays in less than expected.
+- 0.2.0 – 0.2.4 (18 December 2026): 34 collective agreements with minimum pay; agreement and level recognised from the payslip. Year tab with net pay, contributions, taxes and TFR month by month and comparison with the CU. Automatic reading of the CU PDF and encrypted backups on the phone and Google Drive.
+- 0.1.0 (15 December 2026): First version: encrypted archive of payslips and CU without an account, import from PDF, photo or sharing, checks on minimum pay and increments, comparison with the CU and export for the 730.
+
 ## Turbofuel | Motorbike and car maintenance
 URL: https://mpstudios.eu/en/turbofuel/
 
 Turbofuel is an Android app for maintaining motorbikes, scooters, cars and vans: it shows what is fine, what is due soon and what is overdue, with service history, deadlines and vehicle documents.
 
-Motorbikes and scooters free; cars and vans in the PRO version
+First vehicle free and complete; Turbofuel PRO with a one-time payment
 
 ### Dashboard and vehicles
 - Odometer, next service and the state of every part: oil, chain, tyres, brakes, filters.
@@ -581,17 +669,26 @@ Motorbikes and scooters free; cars and vans in the PRO version
 - PDF service book for whoever buys the vehicle; CSV export.
 
 ### Frequently asked questions
-- **Which vehicles does Turbofuel support?** Motorbikes, scooters, cars and vans. Motorbikes and scooters are free; cars and vans are in the PRO version.
+- **Which vehicles does Turbofuel support?** Motorbikes, scooters, cars, vans and electric vehicles. The first vehicle is free and complete; Turbofuel PRO, a one-time payment, unlocks unlimited vehicles, track diary, PDF logbook and sharing.
 - **How does it log mileage?** With the camera: frame the odometer and confirm the number. It works offline.
 - **Does it remind me about road tax, insurance and inspection?** Yes. Deadlines go into the phone calendar with alerts 30, 10, 3 and 1 day before.
 - **Where is the data stored?** On the phone, with backups on the phone and on the user's Google Drive.
+
+### Version history
+- 0.5.2 (23 December 2026): Consumption in km/l on the dashboard, calculated from refuelling. Vehicle photo in its record and a refuelling-only filter in expenses. Dedicated checks for scooters and electric vehicles.
+- 0.5.1 (9 December 2026): Turbofuel PRO with a one-time payment: the first vehicle stays complete and free. Without PRO, vehicles beyond the first stay visible in read-only mode; no data is ever deleted.
+- 0.5.0 (20 November 2026): Tyres screen, vehicle documents and reading of the registration certificate from a photo. Vehicle sharing through a Drive or Dropbox folder, with no account or server. Refuel and Km widgets, import from Fuelio and Drivvo, vehicles in storage and suspended insurance.
+- 0.4.0 (20 November 2026): Workshop archive with map, Navigate and Call. Vehicle NFC tag: TurboScan, which opens the app even when it is closed. Notifications for due components, road tax, insurance and inspection.
+- 0.3.0 (20 November 2026): Deadlines in the phone calendar with reminders at 30, 10, 3 and 1 day. Expenses and consumption, track diary, PDF logbook and free CSV export.
+- 0.2.0 (20 November 2026): Several garages, licence plate, mileage reading with the camera and backup on the phone and Google Drive.
+- 0.1.0 (18 November 2026): First version: dashboard with component status, services and history.
 
 ## Benarri | Digital guest guide for holiday homes
 URL: https://mpstudios.eu/en/benarri/
 
 Benarri is a digital guide for holiday home guests: Wi-Fi, keys, house rules, parking, contacts, buses and emergencies in five languages. It replaces the paper binder and long WhatsApp messages.
 
-Benarri for guests: free; Benarri Host: paid
+Benarri for guests: free; Benarri Host: free for one apartment, Pro and Unlimited licences with a one-time payment
 
 ### Benarri Host, for hosts
 - One guide per apartment, with its own logo and colours.
@@ -608,11 +705,24 @@ Benarri for guests: free; Benarri Host: paid
 - In the host's Google Drive, in a dedicated folder. No developer servers.
 - Guests do not create accounts or sign up.
 
+### Co-management
+- With the Unlimited licence a co-host sees the guide, stays and guests of the apartments you choose to share.
+- Their changes become proposals: you approve or reject them.
+- Access by link or QR code, shared data encrypted, revocable at any time.
+
 ### Frequently asked questions
 - **Do guests need to install an app?** No. The guide also opens in the browser from the shared link; the Benarri app also works offline.
 - **Which languages?** Italian, English, German, French and Spanish. Translation runs on the host's phone and is free.
 - **Where is the data stored?** In the host's Google Drive, in a Benarri folder. There are no developer servers.
 - **Does it work with Airbnb and Booking?** Benarri Host reads the booking calendar (iCal) to create stays with the right dates.
+
+### Version history
+- Benarri 0.9.1 (22 December 2026): On tablets and foldable phones the guide stays centred and readable.
+- Benarri Host 0.12.0 (18 December 2026): Co-management with the Unlimited licence: a co-host sees the guide, stays and guests of shared apartments. The co-host's changes become proposals to approve or reject. Co-host access by link or QR code, shared data encrypted and revocable.
+- Benarri Host 0.11.0 e Benarri 0.9.0 (9 December 2026): Benarri Host free for one apartment; Pro (up to 3) and Unlimited licences with a one-time payment on Google Play. With Pro and Unlimited, guides no longer show «Made with Benarri». If the licence goes down, no apartment is deleted.
+- Benarri Host 0.10.0 e Benarri 0.8.0 (12 November 2026): The guide also opens in the browser for guests without the app; from the web page «Open in the app» leads to the same guide.
+- Benarri Host 0.9.1 (8 November 2026): When an apartment is deleted, guide, photos and stays go to the Google Drive trash, recoverable for 30 days.
+- Benarri Host 0.5.0 – 0.9.0 e Benarri 0.5.0 – 0.7.1 (7 November 2026): iCal booking calendar (Airbnb, Booking) and stays with a link and QR code for each guest. Guest notifications with read log, house rules confirmation, Other services section. Bus times from open data, map of shops and services, backup on the phone and Google Drive.
 
 ## Expense tracking apps with no account and no server: what to check before you pick one
 URL: https://mpstudios.eu/en/guides/expense-app-no-account/
@@ -860,6 +970,8 @@ Cifra gratuita; Cifra+ 5,99 €, pago único
 - 2.5.1 (25 de noviembre de 2026): Filtros: aplicar o quitar un filtro en Movimientos es inmediato incluso con muchos movimientos; antes podía tardar varios segundos y bloquear la app.
 - 2.5.0 (19 de noviembre de 2026): Primera versión de Cifra+ en producción en Google Play. Movimientos: al abrir o plegar un año, la rueda de carga ya no se queda mucho tiempo en pantalla.
 - 2.4.9 (12 de noviembre de 2026): Movimientos: plegar un año en la lista es inmediato incluso con muchos años de movimientos; antes la app podía bloquearse.
+- 2.4.8: Icono: la cartera es más grande y legible. Con el tema claro el teclado del PIN y la barra de estado siguen legibles en la pantalla de bloqueo.
+- 2.4.7: Resumen renovado: patrimonio, ingresos, gastos y ahorro del periodo, gastos por categoría en un anillo. Nuevo icono y movimientos del año en curso divididos por mes.
 - 2.4.5 (23 de octubre de 2026): Copia de seguridad: las copias aparecen en su página y se restauran o borran con un toque; la copia completa incluye también las fotos. Una copia de Cifra+ se puede restaurar en Cifra, con la lista de las partes excluidas. Movimientos vinculados: opción para mantener el importe de cada plantilla. Planificador: orden de los más recientes o de los más antiguos. Búsqueda: los proyectos, beneficiarios y lugares más usados aparecen primero.
 - 2.4.4 (20 de octubre de 2026): Tema claro: en Preferencias › Aspecto › Tema se elige oscuro, claro o como el teléfono. Operaciones con varios movimientos: se empieza sin ningún movimiento marcado. Correcciones de legibilidad.
 - 2.4.3 (18 de octubre de 2026): Inicio guiado: la primera vez Cifra configura contigo las cuentas y, si quieres, el ahorro del 10% de los ingresos con una transferencia mensual. Movimientos mostrados igual en todas las listas, con el icono de la categoría. Pantallas de importación y exportación renovadas; tema claro más cuidado.
@@ -928,15 +1040,33 @@ Teléfono Host: prueba gratuita, después 59,99 € al año; Teléfonos Guest: g
 - Bloqueo con PIN o huella y copia de seguridad de las reglas.
 - Sin cuenta y sin servidores del desarrollador: la contraseña del correo y el PIN se quedan en el teléfono.
 
+### Acciones para el equipo
+- Una regla también puede escribir en un canal de Microsoft Teams, Slack o Google Chat (webhook), con el botón Probar para comprobar la conexión.
+- Registro Excel: cada reenvío añade una fila, que se abre con Excel u Hojas de cálculo de Google.
+- Configurar app Guest: remitentes reservables elegidos con casillas y compañeros tomados de la agenda.
+
 ### Preguntas frecuentes
 - **¿Para qué sirve Batonkey?** Para reenviar automáticamente el contenido de una notificación a la persona que lo necesita, cuando la notificación llega a un teléfono que usan varias personas: una oficina, una tienda, una familia.
 - **¿Cuánto cuesta?** El teléfono Host tiene una prueba gratuita y después cuesta 59,99 € al año. Los teléfonos Guest de los compañeros son siempre gratuitos.
-- **¿Por qué canales reenvía?** Correo electrónico y SMS de forma automática, incluso con la pantalla apagada; también WhatsApp y Telegram.
+- **¿Por qué canales reenvía?** Correo y SMS automáticamente, incluso con la pantalla apagada; WhatsApp y Telegram; canales de Microsoft Teams, Slack y Google Chat; filas en un registro Excel.
 - **¿Puedo limitar el reenvío al horario laboral?** Sí, con el calendario semanal de las reglas.
 - **¿Las notificaciones pasan por un servidor?** No. Batonkey lee las notificaciones solo en el teléfono y no tiene cuentas ni servidores del desarrollador.
 
 ### Historial de versiones
-- 1.2.2 (3 de diciembre de 2026): Primera versión pública en Google Play. Antes de pedir el permiso para enviar SMS, la app explica cómo lo usa: reenvío automático a los números de las reglas y solicitudes de reserva al teléfono Host, con los posibles costes. Texto de los mensajes de reserva más claro.
+- 1.2.4 (diciembre de 2026): Nuevas acciones automáticas en las reglas: mensaje en un canal de Microsoft Teams, Slack o Google Chat (webhook) y fila en el registro Excel. Botón Probar para comprobar al instante la conexión con Teams, Slack o Google Chat. Nueva pantalla Registro Excel: filas guardadas, apertura con Excel u Hojas de cálculo de Google, compartir el archivo.
+- 1.2.3 (diciembre de 2026): «Compañeros del equipo» pasa a ser «Configurar app Guest»: los remitentes reservables se eligen con casillas. Nombre, número y correo del compañero se toman de la agenda. En el teléfono Guest: «Volver a vincular» para escanear un nuevo QR.
+- 1.2.2 (3 de diciembre de 2026): Antes de pedir el permiso para enviar SMS, la app explica cómo lo usa y qué costes puede haber. Textos de la reserva más claros.
+- 1.2.1 (noviembre de 2026): Las reglas reenvían cualquier notificación: avisos, entregas, alarmas.
+- 1.2.0 (noviembre de 2026): Teléfonos Guest: cada compañero instala Batonkey gratis y se vincula con un QR personal. Reserva: el compañero toca el remitente, también desde el widget, y durante unos minutos el siguiente mensaje de ese remitente le llega solo a él. Estadísticas por compañero.
+- 1.1.3 (octubre de 2026): Los SMS se envían automáticamente, como los correos. En el primer inicio un aviso recuerda que los SMS pueden tener coste.
+- 1.1.0 (octubre de 2026): Botón central Mensajes enviados, con hora, remitente, texto y destinatario de cada mensaje. Nueva pestaña Gestión y primeros pasos guiados hasta la primera regla. El calendario semanal acepta horarios que pasan la medianoche.
+- 1.0.9 (octubre de 2026): Copia de seguridad también en Google Drive, si la activas: la app solo ve su carpeta. Nueva pantalla Copia de seguridad y restauración.
+- 1.0.8 (octubre de 2026): Condiciones de uso y política de privacidad consultables desde la app. La app requiere Android 7 o posterior.
+- 1.0.7 (octubre de 2026): Varias reglas para la misma notificación, por orden de prioridad. Remitentes verificados y sección En espera para remitentes parecidos pero no idénticos. Copia de seguridad automática una vez al día.
+- 1.0.6 (septiembre de 2026): Batonkey también habla inglés, español, francés y alemán, según el idioma del teléfono.
+- 1.0.5 (septiembre de 2026): Grupos de destinatarios para asignar a las reglas. Aviso si se interrumpe la recepción de notificaciones.
+- 1.0.4 (septiembre de 2026): Restauración de reglas y ajustes desde una copia. Elección de cuánto tiempo conservar las notificaciones recibidas.
+- 1.0.0 (septiembre de 2026): Primera versión: lectura de notificaciones, reenvío automático por correo, SMS, WhatsApp y Telegram con un toque, reglas con varios destinatarios, calendario semanal, estadísticas, bloqueo con PIN o huella.
 
 ## Payfolio | Nóminas y certificado fiscal
 URL: https://mpstudios.eu/es/payfolio/
@@ -960,18 +1090,31 @@ Gratuita; Plus 2,99 € al mes o 24,99 € al año, con 14 días de prueba
 - PIN y huella opcionales, bloqueo automático tras 2 minutos en segundo plano.
 - Copia de seguridad cifrada con tu contraseña, en archivo o en Google Drive, donde la app solo ve los archivos que crea ella. Sin publicidad y sin estadísticas.
 
+### Sector público
+- Lectura de la nómina NoiPA (Estado, escuela y otros entes), con paga extra, atrasos y recargos locales.
+- Controles de sueldo base, caja de pensiones, fondo de crédito, TFR e IRPEF.
+- Sueldos por grado de Polizia di Stato, Penitenziaria, Carabinieri, Guardia di Finanza, Ejército, Marina y Aeronáutica hasta 2027, excluidos los directivos.
+
 ### Preguntas frecuentes
 - **¿Qué convenios comprueba Payfolio?** Incluye las tablas de mínimos de 34 de los convenios colectivos más extendidos: comercio, metalurgia, turismo, hostelería, construcción, sanidad, sector público, artes gráficas y edición y otros. Cuando las tablas de un año aún no están completas, la comprobación queda no verificable.
 - **¿Las comprobaciones sustituyen a un asesor laboral?** No. Los resultados son orientativos. El informe PDF sirve precisamente para llevarlo al asesor o al sindicato.
 - **¿En qué idiomas está disponible?** Italiano, inglés, español, francés, alemán, rumano, árabe y ucraniano.
 - **¿Dónde guarda los datos?** Solo en el teléfono, en una base de datos cifrada. La copia de seguridad es un archivo cifrado con una contraseña elegida por ti, en archivo o en Google Drive.
 
+### Historial de versiones
+- 0.6.0 (23 de diciembre de 2026): Sector público: lectura de la nómina NoiPA (Estado, escuela y otros entes) y comprobaciones de sueldo base, caja de pensiones, fondo de crédito, TFR e IRPEF. Sueldos por grado de fuerzas policiales y armadas hasta 2027, excluidos los directivos. Cambio de trabajo: los conceptos del nuevo empleador ya no se marcan todos como extraordinarios.
+- 0.5.0 – 0.5.6 (23 de diciembre de 2026): Guía inicial en cuatro pasos y textos revisados en toda la app. Inicio con el resumen del año: neto cobrado, impuestos y cotizaciones, comprobaciones superadas. Filtro «Extraordinarios» en el archivo y copia en Google Drive con el nuevo sistema de autorización de Google.
+- 0.4.0 – 0.4.4 (19 de diciembre de 2026): Nueva pantalla del botón +: cámara, PDF o foto, correo o WhatsApp. Pestañas reordenadas: Inicio, Nóminas, Año y Trabajo. Barra «adónde va el bruto» con neto, INPS, impuestos, fondo de pensiones y otras retenciones.
+- 0.3.0 – 0.3.9 (19 de diciembre de 2026): App traducida al inglés, español, francés, alemán, rumano, árabe y ucraniano. Comparación con el mes anterior con los mismos conceptos, control de IRPEF y deducciones, control INPS más preciso. Sección TFR y fondo de pensiones, con aviso si la empresa aporta menos de lo previsto.
+- 0.2.0 – 0.2.4 (18 de diciembre de 2026): 34 convenios colectivos con los salarios mínimos; convenio y nivel reconocidos desde la nómina. Pestaña Año con neto, cotizaciones, impuestos y TFR mes a mes y comparación con la CU. Lectura automática del PDF de la CU y copias cifradas en el teléfono y Google Drive.
+- 0.1.0 (15 de diciembre de 2026): Primera versión: archivo cifrado de nóminas y CU sin cuenta, importación desde PDF, foto o compartir, controles de mínimos y trienios, comparación con la CU y exportación para la 730.
+
 ## Turbofuel | Mantenimiento de motos y coches
 URL: https://mpstudios.eu/es/turbofuel/
 
 Turbofuel es una app Android para el mantenimiento de motos, scooters, coches y furgonetas: muestra qué está bien, qué se acerca y qué ha vencido, con el historial de intervenciones, los vencimientos y los documentos del vehículo.
 
-Motos y scooters gratis; coches y furgonetas en la versión PRO
+Primer vehículo gratis y completo; Turbofuel PRO con pago único
 
 ### Panel y vehículos
 - Cuentakilómetros, próxima revisión y estado de cada componente: aceite, cadena, neumáticos, frenos, filtros.
@@ -989,17 +1132,26 @@ Motos y scooters gratis; coches y furgonetas en la versión PRO
 - Libro de mantenimiento en PDF para quien compra el vehículo; exportación CSV.
 
 ### Preguntas frecuentes
-- **¿Con qué vehículos funciona Turbofuel?** Motos, scooters, coches y furgonetas. Motos y scooters son gratis; coches y furgonetas están en la versión PRO.
+- **¿Para qué vehículos funciona Turbofuel?** Motos, scooters, coches, furgonetas y vehículos eléctricos. El primer vehículo es gratis y completo; Turbofuel PRO, con pago único, desbloquea vehículos ilimitados, diario de circuito, libro PDF y uso compartido.
 - **¿Cómo registra los kilómetros?** Con la cámara: se enfoca el cuentakilómetros y se confirma el número. Funciona sin internet.
 - **¿Me recuerda el impuesto, el seguro y la inspección?** Sí. Los vencimientos entran en el calendario del teléfono con avisos 30, 10, 3 y 1 día antes.
 - **¿Dónde guarda los datos?** En el teléfono, con copia de seguridad en el teléfono y en el Google Drive del usuario.
+
+### Historial de versiones
+- 0.5.2 (23 de diciembre de 2026): Consumo en km/l en el panel, calculado a partir de los repostajes. Foto del vehículo en su ficha y filtro solo de repostajes en los gastos. Controles específicos para scooters y vehículos eléctricos.
+- 0.5.1 (9 de diciembre de 2026): Turbofuel PRO con pago único: el primer vehículo sigue completo y gratis. Sin PRO los vehículos a partir del segundo siguen visibles en solo lectura; no se borra ningún dato.
+- 0.5.0 (20 de noviembre de 2026): Pantalla Neumáticos, documentos del vehículo y lectura del permiso de circulación desde una foto. Compartir vehículos mediante una carpeta de Drive o Dropbox, sin cuenta ni servidor. Widgets Repostaje y Km, importación desde Fuelio y Drivvo, vehículos guardados y seguro suspendido.
+- 0.4.0 (20 de noviembre de 2026): Archivo de talleres con mapa, Navegar y Llamar. Etiqueta NFC del vehículo: TurboScan, que abre la app aunque esté cerrada. Notificaciones de componentes por vencer, impuesto, seguro e ITV.
+- 0.3.0 (20 de noviembre de 2026): Vencimientos en el calendario del teléfono con recordatorios a 30, 10, 3 y 1 día. Gastos y consumos, diario de circuito, libro PDF y exportación CSV gratuita.
+- 0.2.0 (20 de noviembre de 2026): Varios garajes, matrícula, lectura de km con la cámara y copia en el teléfono y Google Drive.
+- 0.1.0 (18 de noviembre de 2026): Primera versión: panel con el estado de los componentes, intervenciones e historial.
 
 ## Benarri | Guía digital de la casa vacacional
 URL: https://mpstudios.eu/es/benarri/
 
 Benarri es una guía digital para los huéspedes de una casa vacacional: wifi, llaves, normas, aparcamiento, contactos, autobuses y emergencias en cinco idiomas. Sustituye la carpeta de papel y los mensajes largos de WhatsApp.
 
-Benarri para huéspedes: gratuita; Benarri Host: de pago
+Benarri para huéspedes: gratis; Benarri Host: gratis para un apartamento, licencias Pro y Unlimited con pago único
 
 ### Benarri Host, para quien alquila
 - Una guía para cada apartamento, con su logotipo y sus colores.
@@ -1016,11 +1168,24 @@ Benarri para huéspedes: gratuita; Benarri Host: de pago
 - En el Google Drive del anfitrión, en una carpeta propia. Sin servidores del desarrollador.
 - Los huéspedes no crean cuentas ni se registran.
 
+### Cogestión
+- Con la licencia Unlimited un coanfitrión ve guía, estancias y huéspedes de los apartamentos que eliges compartir.
+- Sus cambios se convierten en propuestas: las apruebas o las rechazas.
+- Acceso con enlace o QR, datos compartidos cifrados, revocable en cualquier momento.
+
 ### Preguntas frecuentes
 - **¿Los huéspedes tienen que instalar una app?** No. La guía se abre también en el navegador desde el enlace compartido; con la app Benarri se lee incluso sin conexión.
 - **¿En qué idiomas está la guía?** Italiano, inglés, alemán, francés y español. La traducción se hace en el teléfono del anfitrión y es gratuita.
 - **¿Dónde se guardan los datos?** En el Google Drive del anfitrión, en una carpeta Benarri. No hay servidores del desarrollador.
 - **¿Funciona con Airbnb y Booking?** Benarri Host lee el calendario de reservas (iCal) para crear las estancias con las fechas correctas.
+
+### Historial de versiones
+- Benarri 0.9.1 (22 de diciembre de 2026): En tabletas y teléfonos plegables la guía sigue centrada y legible.
+- Benarri Host 0.12.0 (18 de diciembre de 2026): Cogestión con licencia Unlimited: un coanfitrión ve guía, estancias y huéspedes de los apartamentos compartidos. Los cambios del coanfitrión se convierten en propuestas para aprobar o rechazar. Acceso del coanfitrión con enlace o QR, datos compartidos cifrados y revocables.
+- Benarri Host 0.11.0 e Benarri 0.9.0 (9 de diciembre de 2026): Benarri Host gratis para un apartamento; licencias Pro (hasta 3) y Unlimited con pago único en Google Play. Con Pro y Unlimited las guías ya no muestran «Hecho con Benarri». Si la licencia baja, no se borra ningún apartamento.
+- Benarri Host 0.10.0 e Benarri 0.8.0 (12 de noviembre de 2026): La guía también se abre en el navegador para los huéspedes sin la app; desde la página web «Abrir en la app» lleva a la misma guía.
+- Benarri Host 0.9.1 (8 de noviembre de 2026): Al borrar un apartamento, guía, fotos y estancias van a la papelera de Google Drive, recuperables durante 30 días.
+- Benarri Host 0.5.0 – 0.9.0 e Benarri 0.5.0 – 0.7.1 (7 de noviembre de 2026): Calendario de reservas iCal (Airbnb, Booking) y estancias con enlace y QR para cada huésped. Notificaciones al huésped con registro de lectura, confirmación de las normas de la casa, sección Otros servicios. Horarios de autobús de datos abiertos, mapa de tiendas y servicios, copia en el teléfono y Google Drive.
 
 ## Apps de gastos personales sin cuenta y sin servidor: qué comprobar antes de elegir una
 URL: https://mpstudios.eu/es/guias/app-gastos-sin-cuenta/
@@ -1268,6 +1433,8 @@ Cifra gratuite; Cifra+ 5,99 €, achat unique
 - 2.5.1 (25 novembre 2026): Filtres : appliquer ou retirer un filtre dans les Opérations est immédiat même avec beaucoup d'opérations ; auparavant cela pouvait prendre plusieurs secondes et bloquer l'application.
 - 2.5.0 (19 novembre 2026): Première version de Cifra+ en production sur Google Play. Opérations : quand on ouvre ou replie une année, l'indicateur de chargement ne reste plus longtemps à l'écran.
 - 2.4.9 (12 novembre 2026): Opérations : replier une année dans la liste est immédiat même avec de nombreuses années d'opérations ; auparavant l'application pouvait se bloquer.
+- 2.4.8: Icône : le portefeuille est plus grand et plus lisible. Avec le thème clair, le pavé du code et la barre d'état restent lisibles sur l'écran de verrouillage.
+- 2.4.7: Résumé repensé : patrimoine, revenus, dépenses et épargne de la période, dépenses par catégorie en anneau. Nouvelle icône et opérations de l'année en cours regroupées par mois.
 - 2.4.5 (23 octobre 2026): Sauvegarde : les copies sont listées sur la page de sauvegarde et se restaurent ou se suppriment d'un geste ; la sauvegarde complète inclut aussi les photos. Une sauvegarde de Cifra+ se restaure aussi sur Cifra, avec la liste des parties exclues. Opérations liées : option pour conserver le montant de chaque modèle. Planificateur : tri des plus récentes ou des plus anciennes. Recherche : les projets, bénéficiaires et lieux les plus utilisés apparaissent en premier.
 - 2.4.4 (20 octobre 2026): Thème clair : dans Préférences › Apparence › Thème, choisir sombre, clair ou comme le téléphone. Opérations sur plusieurs mouvements : aucune case n'est cochée au départ. Corrections de lisibilité.
 - 2.4.3 (18 octobre 2026): Démarrage guidé : au premier lancement, Cifra configure avec vous les comptes et, si vous le souhaitez, l'épargne de 10 % des revenus par un virement mensuel. Mouvements affichés de la même façon dans toutes les listes, avec l'icône de la catégorie. Écrans d'import et d'export refaits ; thème clair plus soigné.
@@ -1336,15 +1503,33 @@ Téléphone Host : essai gratuit, puis 59,99 € par an; Téléphones Guest : gr
 - Verrouillage par code PIN ou empreinte et sauvegarde des règles.
 - Aucun compte et aucun serveur du développeur : le mot de passe de l'e-mail et le code PIN restent sur le téléphone.
 
+### Actions pour l'équipe
+- Une règle peut aussi écrire dans un canal Microsoft Teams, Slack ou Google Chat (webhook), avec un bouton Tester pour vérifier la connexion.
+- Journal Excel : chaque transfert ajoute une ligne, à ouvrir avec Excel ou Google Sheets.
+- Configurer l'app Guest : expéditeurs réservables choisis par cases à cocher et collègues pris dans les contacts.
+
 ### Questions fréquentes
 - **À quoi sert Batonkey ?** À transférer automatiquement le contenu d'une notification à la personne qui en a besoin, quand la notification arrive sur un téléphone utilisé par plusieurs personnes : un bureau, un commerce, une famille.
 - **Combien coûte-t-elle ?** Le téléphone Host bénéficie d'un essai gratuit, puis coûte 59,99 € par an. Les téléphones Guest des collègues sont toujours gratuits.
-- **Par quels canaux transfère-t-elle ?** Par e-mail et SMS automatiquement, même écran éteint ; aussi par WhatsApp et Telegram.
+- **Par quels canaux transfère-t-elle ?** E-mail et SMS automatiquement, même écran éteint ; WhatsApp et Telegram ; canaux Microsoft Teams, Slack et Google Chat ; lignes dans un journal Excel.
 - **Puis-je limiter le transfert aux heures de travail ?** Oui, avec le calendrier hebdomadaire des règles.
 - **Les notifications passent-elles par un serveur ?** Non. Batonkey lit les notifications uniquement sur le téléphone et n'a ni compte ni serveur du développeur.
 
 ### Historique des versions
-- 1.2.2 (3 décembre 2026): Première version publique sur Google Play. Avant de demander l'autorisation d'envoyer des SMS, l'application explique comment elle l'utilise : transfert automatique vers les numéros des règles et demandes de réservation au téléphone Host, avec les coûts possibles. Texte des messages de réservation plus clair.
+- 1.2.4 (décembre 2026): Nouvelles actions automatiques dans les règles : message dans un canal Microsoft Teams, Slack ou Google Chat (webhook) et ligne dans le journal Excel. Bouton Tester pour vérifier tout de suite la connexion à Teams, Slack ou Google Chat. Nouvel écran Journal Excel : lignes enregistrées, ouverture avec Excel ou Google Sheets, partage du fichier.
+- 1.2.3 (décembre 2026): «Collègues de l'équipe» devient «Configurer l'app Guest» : les expéditeurs réservables se choisissent par cases à cocher. Nom, numéro et e-mail du collègue se prennent dans les contacts. Sur le téléphone Guest : «Refaire la liaison» pour scanner un nouveau QR.
+- 1.2.2 (3 décembre 2026): Avant de demander l'autorisation d'envoyer des SMS, l'app explique comment elle l'utilise et quels coûts peuvent s'appliquer. Textes de réservation plus clairs.
+- 1.2.1 (novembre 2026): Les règles transfèrent n'importe quelle notification : alertes, livraisons, alarmes.
+- 1.2.0 (novembre 2026): Téléphones Guest : chaque collègue installe Batonkey gratuitement et se relie avec un QR personnel. Réservation : le collègue touche l'expéditeur, aussi depuis le widget, et pendant quelques minutes le message suivant de cet expéditeur n'arrive qu'à lui. Statistiques par collègue.
+- 1.1.3 (octobre 2026): Les SMS partent automatiquement, comme les e-mails. Au premier lancement, un avis rappelle que les SMS peuvent être payants.
+- 1.1.0 (octobre 2026): Bouton central Messages envoyés, avec heure, expéditeur, texte et destinataire de chaque message. Nouvel onglet Gestion et premiers pas guidés jusqu'à la première règle. Le calendrier hebdomadaire accepte les horaires après minuit.
+- 1.0.9 (octobre 2026): Sauvegarde aussi sur Google Drive, si vous l'activez : l'app ne voit que son propre dossier. Nouvel écran Sauvegarde et restauration.
+- 1.0.8 (octobre 2026): Conditions d'utilisation et politique de confidentialité consultables dans l'app. L'app nécessite Android 7 ou ultérieur.
+- 1.0.7 (octobre 2026): Plusieurs règles pour la même notification, par ordre de priorité. Expéditeurs vérifiés et section En attente pour les expéditeurs semblables mais pas identiques. Sauvegarde automatique une fois par jour.
+- 1.0.6 (septembre 2026): Batonkey parle aussi anglais, espagnol, français et allemand, selon la langue du téléphone.
+- 1.0.5 (septembre 2026): Groupes de destinataires à attribuer aux règles. Alerte si la réception des notifications s'interrompt.
+- 1.0.4 (septembre 2026): Restauration des règles et réglages depuis une sauvegarde. Choix de la durée de conservation des notifications reçues.
+- 1.0.0 (septembre 2026): Première version : lecture des notifications, transfert automatique par e-mail, SMS, WhatsApp et Telegram en un geste, règles à plusieurs destinataires, calendrier hebdomadaire, statistiques, verrouillage par code ou empreinte.
 
 ## Payfolio | Bulletins de paie et attestation fiscale
 URL: https://mpstudios.eu/fr/payfolio/
@@ -1368,18 +1553,31 @@ Gratuite ; Plus 2,99 € par mois ou 24,99 € par an, avec 14 jours d'essai
 - Code PIN et empreinte facultatifs, verrouillage automatique après 2 minutes en arrière-plan.
 - Sauvegarde chiffrée avec votre mot de passe, dans un fichier ou sur Google Drive, où l'app ne voit que les fichiers qu'elle crée. Aucune publicité et aucune statistique.
 
+### Fonction publique
+- Lecture du bulletin NoiPA (État, école et autres organismes), avec treizième mois, arriérés et taxes locales.
+- Contrôles du traitement de base, de la caisse de retraite, du fonds de crédit, du TFR et de l'IRPEF.
+- Traitements par grade de la Polizia di Stato, Penitenziaria, Carabinieri, Guardia di Finanza, Armée de terre, Marine et Armée de l'air jusqu'en 2027, hors dirigeants.
+
 ### Questions fréquentes
 - **Quelles conventions Payfolio contrôle-t-elle ?** Les grilles de minima sont incluses pour 34 des conventions collectives les plus répandues : commerce, métallurgie, tourisme, restauration, bâtiment, santé, fonction publique, imprimerie et édition et d'autres. Quand les grilles d'une année ne sont pas encore complètes, le contrôle reste non vérifiable.
 - **Les contrôles remplacent-ils un conseiller en paie ?** Non. Les résultats sont indicatifs. Le rapport PDF sert justement à le montrer au conseiller ou au syndicat.
 - **Dans quelles langues est-elle disponible ?** Italien, anglais, espagnol, français, allemand, roumain, arabe et ukrainien.
 - **Où sont stockées les données ?** Uniquement sur le téléphone, dans une base chiffrée. La sauvegarde est un fichier chiffré avec un mot de passe choisi par vous, gardé en fichier ou sur Google Drive.
 
+### Historique des versions
+- 0.6.0 (23 décembre 2026): Fonction publique : lecture du bulletin NoiPA (État, école et autres organismes) et contrôles du traitement de base, de la caisse de retraite, du fonds de crédit, du TFR et de l'IRPEF. Traitements par grade des forces de police et des forces armées jusqu'en 2027, hors dirigeants. Changement d'emploi : les lignes du nouvel employeur ne sont plus toutes marquées comme exceptionnelles.
+- 0.5.0 – 0.5.6 (23 décembre 2026): Guide de démarrage en quatre étapes et textes revus dans toute l'app. Accueil avec le bilan de l'année : net perçu, impôts et cotisations, contrôles réussis. Filtre «Exceptionnel» dans l'archive et sauvegarde Google Drive avec le nouveau système d'autorisation de Google.
+- 0.4.0 – 0.4.4 (19 décembre 2026): Nouvel écran du bouton + : appareil photo, PDF ou photo, e-mail ou WhatsApp. Onglets réorganisés : Accueil, Bulletins, Année et Travail. Barre «où va le brut» avec net, INPS, impôts, fonds de pension et autres retenues.
+- 0.3.0 – 0.3.9 (19 décembre 2026): App traduite en anglais, espagnol, français, allemand, roumain, arabe et ukrainien. Comparaison avec le mois précédent à lignes égales, contrôle de l'IRPEF et des déductions, contrôle INPS plus précis. Section TFR et fonds de pension, avec alerte si l'employeur verse moins que prévu.
+- 0.2.0 – 0.2.4 (18 décembre 2026): 34 conventions collectives avec les salaires minimaux ; convention et niveau reconnus sur le bulletin. Onglet Année avec net, cotisations, impôts et TFR mois par mois et comparaison avec la CU. Lecture automatique du PDF de la CU et sauvegardes chiffrées sur le téléphone et Google Drive.
+- 0.1.0 (15 décembre 2026): Première version : archive chiffrée des bulletins et de la CU sans compte, import depuis PDF, photo ou partage, contrôles des minima et de l'ancienneté, comparaison avec la CU et export pour la 730.
+
 ## Turbofuel | Entretien des motos et voitures
 URL: https://mpstudios.eu/fr/turbofuel/
 
 Turbofuel est une application Android pour l'entretien des motos, scooters, voitures et utilitaires : elle montre ce qui est en ordre, ce qui approche et ce qui est dépassé, avec l'historique des interventions, les échéances et les documents du véhicule.
 
-Motos et scooters gratuits; voitures et utilitaires dans la version PRO
+Premier véhicule gratuit et complet ; Turbofuel PRO en paiement unique
 
 ### Tableau de bord et véhicules
 - Compteur kilométrique, prochaine révision et état de chaque pièce : huile, chaîne, pneus, freins, filtres.
@@ -1397,17 +1595,26 @@ Motos et scooters gratuits; voitures et utilitaires dans la version PRO
 - Carnet d'entretien en PDF pour l'acheteur du véhicule ; export CSV.
 
 ### Questions fréquentes
-- **Avec quels véhicules Turbofuel fonctionne-t-elle ?** Motos, scooters, voitures et utilitaires. Motos et scooters sont gratuits ; voitures et utilitaires sont dans la version PRO.
+- **Pour quels véhicules fonctionne Turbofuel ?** Motos, scooters, voitures, utilitaires et véhicules électriques. Le premier véhicule est gratuit et complet ; Turbofuel PRO, en paiement unique, débloque les véhicules illimités, le journal de piste, le carnet PDF et le partage.
 - **Comment enregistre-t-elle le kilométrage ?** Avec l'appareil photo : on cadre le compteur et on confirme le chiffre. Cela fonctionne sans internet.
 - **Me rappelle-t-elle la taxe, l'assurance et le contrôle technique ?** Oui. Les échéances entrent dans le calendrier du téléphone avec rappels 30, 10, 3 et 1 jour avant.
 - **Où sont enregistrées les données ?** Sur le téléphone, avec sauvegarde sur le téléphone et sur le Google Drive de l'utilisateur.
+
+### Historique des versions
+- 0.5.2 (23 décembre 2026): Consommation en km/l sur le tableau de bord, calculée à partir des pleins. Photo du véhicule dans sa fiche et filtre des seuls pleins dans les dépenses. Contrôles dédiés aux scooters et aux véhicules électriques.
+- 0.5.1 (9 décembre 2026): Turbofuel PRO en paiement unique : le premier véhicule reste complet et gratuit. Sans PRO, les véhicules au-delà du premier restent visibles en lecture seule ; aucune donnée n'est supprimée.
+- 0.5.0 (20 novembre 2026): Écran Pneus, documents du véhicule et lecture de la carte grise à partir d'une photo. Partage des véhicules via un dossier Drive ou Dropbox, sans compte ni serveur. Widgets Plein et Km, import depuis Fuelio et Drivvo, véhicules remisés et assurance suspendue.
+- 0.4.0 (20 novembre 2026): Archive des garages avec carte, Naviguer et Appeler. Tag NFC du véhicule : TurboScan, qui ouvre l'app même fermée. Notifications pour les pièces à échéance, la vignette, l'assurance et le contrôle technique.
+- 0.3.0 (20 novembre 2026): Échéances dans le calendrier du téléphone avec rappels à 30, 10, 3 et 1 jour. Dépenses et consommation, journal de piste, carnet PDF et export CSV gratuit.
+- 0.2.0 (20 novembre 2026): Plusieurs garages, plaque du véhicule, lecture des km à l'appareil photo et sauvegarde sur le téléphone et Google Drive.
+- 0.1.0 (18 novembre 2026): Première version : tableau de bord avec l'état des pièces, interventions et historique.
 
 ## Benarri | Guide numérique de la location de vacances
 URL: https://mpstudios.eu/fr/benarri/
 
 Benarri est un guide numérique pour les voyageurs d'une location de vacances : Wi-Fi, clés, règles, stationnement, contacts, bus et urgences en cinq langues. Il remplace le classeur papier et les longs messages WhatsApp.
 
-Benarri pour les voyageurs : gratuit; Benarri Host : payant
+Benarri pour les hôtes : gratuite ; Benarri Host : gratuite pour un appartement, licences Pro et Unlimited en paiement unique
 
 ### Benarri Host, pour les loueurs
 - Un guide par logement, avec son logo et ses couleurs.
@@ -1424,11 +1631,24 @@ Benarri pour les voyageurs : gratuit; Benarri Host : payant
 - Dans le Google Drive du loueur, dans un dossier dédié. Aucun serveur du développeur.
 - Les voyageurs ne créent pas de compte et ne s'inscrivent pas.
 
+### Cogestion
+- Avec la licence Unlimited, un co-hôte voit le guide, les séjours et les hôtes des appartements que vous choisissez de partager.
+- Ses modifications deviennent des propositions : vous les approuvez ou les refusez.
+- Accès par lien ou QR, données partagées chiffrées, révocable à tout moment.
+
 ### Questions fréquentes
 - **Les voyageurs doivent-ils installer une application ?** Non. Le guide s'ouvre aussi dans le navigateur depuis le lien partagé ; avec l'application Benarri, il se lit même hors connexion.
 - **Dans quelles langues est le guide ?** Italien, anglais, allemand, français et espagnol. La traduction se fait sur le téléphone du loueur et elle est gratuite.
 - **Où sont enregistrées les données ?** Dans le Google Drive du loueur, dans un dossier Benarri. Il n'y a pas de serveur du développeur.
 - **Fonctionne-t-il avec Airbnb et Booking ?** Benarri Host lit le calendrier des réservations (iCal) pour créer les séjours aux bonnes dates.
+
+### Historique des versions
+- Benarri 0.9.1 (22 décembre 2026): Sur tablettes et téléphones pliables, le guide reste centré et lisible.
+- Benarri Host 0.12.0 (18 décembre 2026): Cogestion avec la licence Unlimited : un co-hôte voit le guide, les séjours et les hôtes des appartements partagés. Les modifications du co-hôte deviennent des propositions à approuver ou refuser. Accès du co-hôte par lien ou QR, données partagées chiffrées et révocables.
+- Benarri Host 0.11.0 e Benarri 0.9.0 (9 décembre 2026): Benarri Host gratuite pour un appartement ; licences Pro (jusqu'à 3) et Unlimited en paiement unique sur Google Play. Avec Pro et Unlimited, les guides n'affichent plus «Réalisé avec Benarri». Si la licence baisse, aucun appartement n'est supprimé.
+- Benarri Host 0.10.0 e Benarri 0.8.0 (12 novembre 2026): Le guide s'ouvre aussi dans le navigateur pour les hôtes sans l'app ; depuis la page web, «Ouvrir dans l'app» mène au même guide.
+- Benarri Host 0.9.1 (8 novembre 2026): En supprimant un appartement, guide, photos et séjours vont dans la corbeille de Google Drive, récupérables pendant 30 jours.
+- Benarri Host 0.5.0 – 0.9.0 e Benarri 0.5.0 – 0.7.1 (7 novembre 2026): Calendrier de réservations iCal (Airbnb, Booking) et séjours avec lien et QR pour chaque hôte. Notifications à l'hôte avec journal de lecture, confirmation du règlement de la maison, section Autres services. Horaires de bus issus des données ouvertes, carte des commerces et services, sauvegarde sur le téléphone et Google Drive.
 
 ## Applications de dépenses personnelles sans compte ni serveur : que vérifier avant d'en choisir une
 URL: https://mpstudios.eu/fr/guides/application-depenses-sans-compte/
@@ -1676,6 +1896,8 @@ Cifra kostenlos; Cifra+ 5,99 €, Einmalkauf
 - 2.5.1 (25. November 2026): Filter: Einen Filter in den Buchungen setzen oder entfernen geht sofort, auch bei vielen Buchungen; vorher konnte es mehrere Sekunden dauern und die App blockieren.
 - 2.5.0 (19. November 2026): Erste Produktionsversion von Cifra+ bei Google Play. Buchungen: Beim Öffnen oder Zuklappen eines Jahres bleibt das Ladesymbol nicht mehr lange auf dem Bildschirm.
 - 2.4.9 (12. November 2026): Buchungen: Ein Jahr in der Liste zuzuklappen geht sofort, auch bei vielen Jahren an Buchungen; vorher konnte die App hängen bleiben.
+- 2.4.8: Symbol: Die Geldbörse ist größer und besser lesbar. Im hellen Design bleiben PIN-Feld und Statusleiste auf dem Sperrbildschirm lesbar.
+- 2.4.7: Neue Übersicht: Vermögen, Einnahmen, Ausgaben und Ersparnis des Zeitraums, Ausgaben nach Kategorie als Ring. Neues Symbol und Buchungen des laufenden Jahres nach Monat gegliedert.
 - 2.4.5 (23. Oktober 2026): Sicherung: Die Kopien stehen auf der Sicherungsseite und lassen sich mit einem Tippen wiederherstellen oder löschen; die vollständige Sicherung enthält auch die Fotos. Eine Cifra+-Sicherung lässt sich auch in Cifra wiederherstellen, mit einer Liste der ausgelassenen Teile. Verknüpfte Buchungen: Option, den Betrag jeder Vorlage beizubehalten. Planer: Sortierung nach neuesten oder ältesten. Suche: die meistgenutzten Projekte, Empfänger und Orte erscheinen zuerst.
 - 2.4.4 (20. Oktober 2026): Helles Design: unter Einstellungen › Darstellung › Design dunkel, hell oder wie das Telefon wählen. Aktionen für mehrere Buchungen: Zu Beginn ist nichts angehakt. Korrekturen der Lesbarkeit.
 - 2.4.3 (18. Oktober 2026): Geführter Start: Beim ersten Öffnen richtet Cifra mit Ihnen die Konten ein und auf Wunsch das Sparen von 10 % der Einnahmen per monatlicher Überweisung. Buchungen werden in allen Listen gleich angezeigt, mit dem Kategoriesymbol. Neue Bildschirme für Import und Export; überarbeitetes helles Design.
@@ -1744,15 +1966,33 @@ Host-Telefon: kostenloser Test, danach 59,99 € pro Jahr; Guest-Telefone: koste
 - Sperre per PIN oder Fingerabdruck und Sicherung der Regeln.
 - Kein Konto und keine Server des Entwicklers: E-Mail-Passwort und PIN bleiben auf dem Telefon.
 
+### Aktionen fürs Team
+- Eine Regel kann auch in einen Microsoft-Teams-, Slack- oder Google-Chat-Kanal schreiben (Webhook), mit Test-Taste zur Prüfung der Verbindung.
+- Excel-Protokoll: Jede Weiterleitung fügt eine Zeile hinzu, zu öffnen mit Excel oder Google Tabellen.
+- Guest-App einrichten: reservierbare Absender per Häkchen, Kollegen aus dem Adressbuch.
+
 ### Häufige Fragen
 - **Wofür ist Batonkey gedacht?** Um den Inhalt einer Benachrichtigung automatisch an die Person weiterzuleiten, die ihn braucht, wenn die Benachrichtigung auf einem Telefon ankommt, das mehrere Personen nutzen: ein Büro, ein Geschäft, eine Familie.
 - **Was kostet die App?** Das Host-Telefon hat einen kostenlosen Test und kostet danach 59,99 € pro Jahr. Die Guest-Telefone der Kollegen sind immer kostenlos.
-- **Über welche Kanäle leitet sie weiter?** Per E-Mail und SMS automatisch, auch bei ausgeschaltetem Bildschirm; außerdem per WhatsApp und Telegram.
+- **Über welche Kanäle leitet sie weiter?** E-Mail und SMS automatisch, auch bei ausgeschaltetem Bildschirm; WhatsApp und Telegram; Kanäle in Microsoft Teams, Slack und Google Chat; Zeilen in einem Excel-Protokoll.
 - **Kann ich die Weiterleitung auf Arbeitszeiten beschränken?** Ja, mit dem Wochenplan der Regeln.
 - **Laufen die Benachrichtigungen über einen Server?** Nein. Batonkey liest die Benachrichtigungen nur auf dem Telefon und hat weder Konten noch Server des Entwicklers.
 
 ### Versionsverlauf
-- 1.2.2 (3. Dezember 2026): Erste öffentliche Version bei Google Play. Bevor die App die Berechtigung zum SMS-Versand anfragt, erklärt sie, wofür sie sie nutzt: automatische Weiterleitung an die Nummern der Regeln und Reservierungsanfragen an das Host-Telefon, mit möglichen Kosten. Klarere Texte der Reservierungsnachrichten.
+- 1.2.4 (Dezember 2026): Neue automatische Aktionen in Regeln: Nachricht in einem Microsoft-Teams-, Slack- oder Google-Chat-Kanal (Webhook) und Zeile im Excel-Protokoll. Test-Taste, um die Verbindung zu Teams, Slack oder Google Chat sofort zu prüfen. Neue Ansicht Excel-Protokoll: gespeicherte Zeilen, Öffnen mit Excel oder Google Tabellen, Datei teilen.
+- 1.2.3 (Dezember 2026): «Team-Kollegen» heißt jetzt «Guest-App einrichten»: reservierbare Absender werden per Häkchen gewählt. Name, Nummer und E-Mail des Kollegen kommen aus dem Adressbuch. Auf dem Guest-Telefon: «Neu verbinden», um einen neuen QR-Code zu scannen.
+- 1.2.2 (3. Dezember 2026): Bevor die App die SMS-Berechtigung anfragt, erklärt sie, wofür sie sie nutzt und welche Kosten entstehen können. Klarere Texte bei der Reservierung.
+- 1.2.1 (November 2026): Regeln leiten jede Benachrichtigung weiter: Hinweise, Lieferungen, Alarme.
+- 1.2.0 (November 2026): Guest-Telefone: Jeder Kollege installiert Batonkey kostenlos und verbindet sich mit einem persönlichen QR-Code. Reservierung: Der Kollege tippt auf den Absender, auch im Widget, und für einige Minuten geht die nächste Nachricht dieses Absenders nur an ihn. Statistiken pro Kollege.
+- 1.1.3 (Oktober 2026): SMS werden automatisch gesendet, wie E-Mails. Beim ersten Start weist ein Hinweis darauf hin, dass SMS Kosten verursachen können.
+- 1.1.0 (Oktober 2026): Zentrale Taste Gesendete Nachrichten mit Uhrzeit, Absender, Text und Empfänger jeder Nachricht. Neuer Reiter Verwaltung und geführte erste Schritte bis zur ersten Regel. Der Wochenplan akzeptiert Zeiten über Mitternacht.
+- 1.0.9 (Oktober 2026): Backup auch in Google Drive, wenn Sie es aktivieren: Die App sieht nur ihren eigenen Ordner. Neue Ansicht Sichern und wiederherstellen.
+- 1.0.8 (Oktober 2026): Nutzungsbedingungen und Datenschutzerklärung in der App abrufbar. Die App erfordert Android 7 oder neuer.
+- 1.0.7 (Oktober 2026): Mehrere Regeln für dieselbe Benachrichtigung, nach Priorität. Verifizierte Absender und Bereich Wartend für ähnliche, aber nicht identische Absender. Automatisches Backup einmal täglich.
+- 1.0.6 (September 2026): Batonkey spricht jetzt auch Englisch, Spanisch, Französisch und Deutsch, je nach Sprache des Telefons.
+- 1.0.5 (September 2026): Empfängergruppen, die Regeln zugewiesen werden. Hinweis, wenn der Empfang von Benachrichtigungen unterbrochen wird.
+- 1.0.4 (September 2026): Wiederherstellen von Regeln und Einstellungen aus einem Backup. Wählbar, wie lange eingehende Benachrichtigungen bleiben.
+- 1.0.0 (September 2026): Erste Version: Lesen von Benachrichtigungen, automatische Weiterleitung per E-Mail, SMS, WhatsApp und Telegram mit einem Tipp, Regeln mit mehreren Empfängern, Wochenplan, Statistiken, Sperre mit PIN oder Fingerabdruck.
 
 ## Payfolio | Gehaltsabrechnungen und Steuerbescheinigung
 URL: https://mpstudios.eu/de/payfolio/
@@ -1776,18 +2016,31 @@ Kostenlos; Plus 2,99 € im Monat oder 24,99 € im Jahr, mit 14 Tagen Testzeit
 - PIN und Fingerabdruck optional, automatische Sperre nach 2 Minuten im Hintergrund.
 - Backup mit Ihrem eigenen Passwort verschlüsselt, als Datei oder in Google Drive, wo die App nur die Dateien sieht, die sie selbst anlegt. Keine Werbung und keine Statistik.
 
+### Öffentlicher Dienst
+- Lesen der NoiPA-Abrechnung (Staat, Schule und andere Stellen) mit dreizehntem Gehalt, Nachzahlungen und lokalen Zuschlägen.
+- Prüfung von Grundgehalt, Pensionskasse, Kreditfonds, TFR und Einkommensteuer.
+- Bezüge nach Dienstgrad für Polizia di Stato, Penitenziaria, Carabinieri, Guardia di Finanza, Heer, Marine und Luftwaffe bis 2027, ohne Führungskräfte.
+
 ### Häufige Fragen
 - **Welche Tarifverträge prüft Payfolio?** Die Mindestlohntabellen sind für 34 der verbreitetsten Tarifverträge enthalten: Handel, Metall, Tourismus, Gastgewerbe, Bau, Gesundheitswesen, öffentlicher Dienst, Druck und Verlag und weitere. Sind die Tabellen eines Jahres noch nicht vollständig, bleibt die Prüfung nicht prüfbar.
 - **Ersetzen die Prüfungen einen Lohnberater?** Nein. Die Ergebnisse sind Richtwerte. Der PDF-Bericht ist gerade dafür gedacht, ihn einem Berater oder der Gewerkschaft zu zeigen.
 - **In welchen Sprachen ist die App verfügbar?** Italienisch, Englisch, Spanisch, Französisch, Deutsch, Rumänisch, Arabisch und Ukrainisch.
 - **Wo werden die Daten gespeichert?** Nur auf dem Telefon, in einer verschlüsselten Datenbank. Das Backup ist eine mit einem Passwort Ihrer Wahl verschlüsselte Datei, als Datei oder in Google Drive.
 
+### Versionsverlauf
+- 0.6.0 (23. Dezember 2026): Öffentlicher Dienst: Lesen der NoiPA-Abrechnung (Staat, Schule und andere Stellen) und Prüfung von Grundgehalt, Pensionskasse, Kreditfonds, TFR und Einkommensteuer. Bezüge nach Dienstgrad für Polizei und Streitkräfte bis 2027, ohne Führungskräfte. Jobwechsel: Positionen des neuen Arbeitgebers werden nicht mehr alle als Einmalzahlung markiert.
+- 0.5.0 – 0.5.6 (23. Dezember 2026): Einführung in vier Schritten und überarbeitete Texte in der ganzen App. Startseite mit Jahresübersicht: erhaltenes Netto, Steuern und Beiträge, bestandene Prüfungen. Filter «Einmalzahlung» im Archiv und Google-Drive-Backup mit dem neuen Autorisierungssystem von Google.
+- 0.4.0 – 0.4.4 (19. Dezember 2026): Neue Ansicht der +-Taste: Kamera, PDF oder Foto, E-Mail oder WhatsApp. Reiter neu geordnet: Start, Abrechnungen, Jahr und Arbeit. Leiste «wohin das Brutto geht» mit Netto, INPS, Steuern, Pensionsfonds und weiteren Abzügen.
+- 0.3.0 – 0.3.9 (19. Dezember 2026): App übersetzt ins Englische, Spanische, Französische, Deutsche, Rumänische, Arabische und Ukrainische. Vergleich mit dem Vormonat bei gleichen Positionen, Prüfung von Einkommensteuer und Abzügen, genauere INPS-Prüfung. Bereich TFR und Pensionsfonds mit Hinweis, wenn der Arbeitgeber weniger als vorgesehen einzahlt.
+- 0.2.0 – 0.2.4 (18. Dezember 2026): 34 Tarifverträge mit Mindestlöhnen; Vertrag und Stufe werden aus der Abrechnung erkannt. Reiter Jahr mit Netto, Beiträgen, Steuern und TFR Monat für Monat und Vergleich mit der CU. Automatisches Lesen des CU-PDFs und verschlüsselte Backups auf dem Telefon und in Google Drive.
+- 0.1.0 (15. Dezember 2026): Erste Version: verschlüsseltes Archiv von Abrechnungen und CU ohne Konto, Import aus PDF, Foto oder Teilen, Prüfung von Mindestlohn und Zulagen, Vergleich mit der CU und Export für die 730.
+
 ## Turbofuel | Wartung von Motorrad und Auto
 URL: https://mpstudios.eu/de/turbofuel/
 
 Turbofuel ist eine Android-App für die Wartung von Motorrädern, Rollern, Autos und Transportern: Sie zeigt, was in Ordnung ist, was bald fällig ist und was überfällig ist, mit Wartungsverlauf, Fristen und Fahrzeugdokumenten.
 
-Motorräder und Roller kostenlos; Autos und Transporter in der PRO-Version
+Erstes Fahrzeug kostenlos und vollständig; Turbofuel PRO mit Einmalzahlung
 
 ### Cockpit und Fahrzeuge
 - Kilometerstand, nächste Inspektion und Zustand jedes Bauteils: Öl, Kette, Reifen, Bremsen, Filter.
@@ -1805,17 +2058,26 @@ Motorräder und Roller kostenlos; Autos und Transporter in der PRO-Version
 - Wartungsheft als PDF für den Käufer des Fahrzeugs; CSV-Export.
 
 ### Häufige Fragen
-- **Für welche Fahrzeuge eignet sich Turbofuel?** Motorräder, Roller, Autos und Transporter. Motorräder und Roller sind kostenlos; Autos und Transporter gibt es in der PRO-Version.
+- **Für welche Fahrzeuge funktioniert Turbofuel?** Motorräder, Roller, Autos, Transporter und Elektrofahrzeuge. Das erste Fahrzeug ist kostenlos und vollständig; Turbofuel PRO mit Einmalzahlung schaltet unbegrenzte Fahrzeuge, Rennstrecken-Tagebuch, PDF-Serviceheft und Teilen frei.
 - **Wie erfasst die App den Kilometerstand?** Mit der Kamera: Tacho ins Bild nehmen und die Zahl bestätigen. Das funktioniert ohne Internet.
 - **Erinnert sie an Steuer, Versicherung und Hauptuntersuchung?** Ja. Die Fristen kommen in den Kalender des Telefons, mit Erinnerungen 30, 10, 3 und 1 Tag vorher.
 - **Wo werden die Daten gespeichert?** Auf dem Telefon, mit Sicherung auf dem Telefon und im Google Drive des Nutzers.
+
+### Versionsverlauf
+- 0.5.2 (23. Dezember 2026): Verbrauch in km/l im Cockpit, berechnet aus den Tankvorgängen. Foto des Fahrzeugs in seinem Datenblatt und Filter nur für Tankvorgänge bei den Ausgaben. Eigene Prüfungen für Roller und Elektrofahrzeuge.
+- 0.5.1 (9. Dezember 2026): Turbofuel PRO mit Einmalzahlung: Das erste Fahrzeug bleibt vollständig und kostenlos. Ohne PRO bleiben weitere Fahrzeuge schreibgeschützt sichtbar; es werden keine Daten gelöscht.
+- 0.5.0 (20. November 2026): Ansicht Reifen, Fahrzeugdokumente und Lesen des Fahrzeugscheins per Foto. Fahrzeuge teilen über einen Drive- oder Dropbox-Ordner, ohne Konto und Server. Widgets Tanken und Km, Import aus Fuelio und Drivvo, eingelagerte Fahrzeuge und ausgesetzte Versicherung.
+- 0.4.0 (20. November 2026): Werkstattarchiv mit Karte, Navigieren und Anrufen. NFC-Tag des Fahrzeugs: TurboScan, das die App auch geschlossen öffnet. Benachrichtigungen für fällige Teile, Kfz-Steuer, Versicherung und Hauptuntersuchung.
+- 0.3.0 (20. November 2026): Fristen im Kalender des Telefons mit Erinnerungen nach 30, 10, 3 und 1 Tag. Ausgaben und Verbrauch, Rennstrecken-Tagebuch, PDF-Serviceheft und kostenloser CSV-Export.
+- 0.2.0 (20. November 2026): Mehrere Garagen, Kennzeichen, Kilometerstand per Kamera und Backup auf dem Telefon und in Google Drive.
+- 0.1.0 (18. November 2026): Erste Version: Cockpit mit Zustand der Teile, Wartungen und Verlauf.
 
 ## Benarri | Digitale Gästemappe für Ferienwohnungen
 URL: https://mpstudios.eu/de/benarri/
 
 Benarri ist eine digitale Gästemappe für Ferienwohnungen: WLAN, Schlüssel, Hausregeln, Parken, Kontakte, Busse und Notfälle in fünf Sprachen. Sie ersetzt den Papierordner und lange WhatsApp-Nachrichten.
 
-Benarri für Gäste: kostenlos; Benarri Host: kostenpflichtig
+Benarri für Gäste: kostenlos; Benarri Host: kostenlos für eine Wohnung, Pro- und Unlimited-Lizenz mit Einmalzahlung
 
 ### Benarri Host, für Gastgeber
 - Eine Mappe pro Wohnung, mit eigenem Logo und eigenen Farben.
@@ -1832,11 +2094,24 @@ Benarri für Gäste: kostenlos; Benarri Host: kostenpflichtig
 - Im Google Drive des Gastgebers, in einem eigenen Ordner. Keine Server des Entwicklers.
 - Gäste legen kein Konto an und registrieren sich nicht.
 
+### Co-Verwaltung
+- Mit der Unlimited-Lizenz sieht ein Co-Host Leitfaden, Aufenthalte und Gäste der Wohnungen, die Sie teilen.
+- Seine Änderungen werden zu Vorschlägen: Sie nehmen sie an oder lehnen sie ab.
+- Zugang per Link oder QR-Code, geteilte Daten verschlüsselt, jederzeit widerrufbar.
+
 ### Häufige Fragen
 - **Müssen Gäste eine App installieren?** Nein. Die Mappe öffnet sich auch im Browser über den geteilten Link; mit der Benarri-App ist sie auch offline lesbar.
 - **In welchen Sprachen gibt es die Mappe?** Italienisch, Englisch, Deutsch, Französisch und Spanisch. Die Übersetzung läuft auf dem Telefon des Gastgebers und ist kostenlos.
 - **Wo werden die Daten gespeichert?** Im Google Drive des Gastgebers, in einem Benarri-Ordner. Es gibt keine Server des Entwicklers.
 - **Funktioniert es mit Airbnb und Booking?** Benarri Host liest den Buchungskalender (iCal), um Aufenthalte mit den richtigen Daten anzulegen.
+
+### Versionsverlauf
+- Benarri 0.9.1 (22. Dezember 2026): Auf Tablets und faltbaren Telefonen bleibt der Leitfaden zentriert und lesbar.
+- Benarri Host 0.12.0 (18. Dezember 2026): Co-Verwaltung mit der Unlimited-Lizenz: Ein Co-Host sieht Leitfaden, Aufenthalte und Gäste der geteilten Wohnungen. Änderungen des Co-Hosts werden zu Vorschlägen, die man annimmt oder ablehnt. Zugang des Co-Hosts per Link oder QR-Code, geteilte Daten verschlüsselt und widerrufbar.
+- Benarri Host 0.11.0 e Benarri 0.9.0 (9. Dezember 2026): Benarri Host kostenlos für eine Wohnung; Pro- (bis zu 3) und Unlimited-Lizenz mit Einmalzahlung bei Google Play. Mit Pro und Unlimited zeigen die Leitfäden nicht mehr «Erstellt mit Benarri». Sinkt die Lizenz, wird keine Wohnung gelöscht.
+- Benarri Host 0.10.0 e Benarri 0.8.0 (12. November 2026): Der Leitfaden öffnet sich auch im Browser für Gäste ohne App; auf der Webseite führt «In der App öffnen» zum selben Leitfaden.
+- Benarri Host 0.9.1 (8. November 2026): Beim Löschen einer Wohnung landen Leitfaden, Fotos und Aufenthalte im Google-Drive-Papierkorb, 30 Tage wiederherstellbar.
+- Benarri Host 0.5.0 – 0.9.0 e Benarri 0.5.0 – 0.7.1 (7. November 2026): iCal-Buchungskalender (Airbnb, Booking) und Aufenthalte mit Link und QR-Code für jeden Gast. Benachrichtigungen an Gäste mit Leseprotokoll, Bestätigung der Hausregeln, Bereich Weitere Leistungen. Busfahrpläne aus offenen Daten, Karte mit Geschäften und Diensten, Backup auf dem Telefon und in Google Drive.
 
 ## Ausgaben-Apps ohne Konto und ohne Server: Was Sie vor der Wahl prüfen sollten
 URL: https://mpstudios.eu/de/ratgeber/ausgaben-app-ohne-konto/
